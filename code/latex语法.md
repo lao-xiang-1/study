@@ -32,6 +32,104 @@ $$
 
 *示例*：`$\int x \, dx$`（在 `x` 和 `dx` 间加小空格）。
 
+## 希腊字母
+
+希腊字母用 `\` 加上其英文名称输入：**小写**命令直接写名称（如 `\alpha`），**大写**命令首字母大写（如 `\Gamma`）。
+
+### 小写希腊字母
+
+|    字母    | 命令              |     字母     | 命令                        |    字母    | 命令                    |
+| :------: | :-------------- | :--------: | :------------------------ | :------: | :-------------------- |
+| $\alpha$ | `\alpha`        |  $\beta$   | `\beta`                   | $\gamma$ | `\gamma`              |
+| $\delta$ | `\delta`        | $\epsilon$ | `\epsilon`（`\varepsilon`） | $\zeta$  | `\zeta`               |
+|  $\eta$  | `\eta`          |  $\theta$  | `\theta`（`\vartheta`）     | $\iota$  | `\iota`               |
+| $\kappa$ | `\kappa`        | $\lambda$  | `\lambda`                 |  $\mu$   | `\mu`                 |
+|  $\nu$   | `\nu`           |   $\xi$    | `\xi`                     |   $o$    | 无命令，直接用 `o`           |
+|  $\pi$   | `\pi`（`\varpi`） |   $\rho$   | `\rho`（`\varrho`）         | $\sigma$ | `\sigma`（`\varsigma`） |
+|  $\tau$  | `\tau`          | $\upsilon$ | `\upsilon`                |  $\phi$  | `\phi`（`\varphi`）     |
+|  $\chi$  | `\chi`          |   $\psi$   | `\psi`                    | $\omega$ | `\omega`              |
+
+### 大写希腊字母
+
+| 字母 | 命令 | 字母 | 命令 | 字母 | 命令 |
+| :---: | :--- | :---: | :--- | :---: | :--- |
+| $\Gamma$ | `\Gamma` | $\Delta$ | `\Delta` | $\Theta$ | `\Theta` |
+| $\Lambda$ | `\Lambda` | $\Xi$ | `\Xi` | $\Pi$ | `\Pi` |
+| $\Sigma$ | `\Sigma` | $\Upsilon$ | `\Upsilon` | $\Phi$ | `\Phi` |
+| $\Psi$ | `\Psi` | $\Omega$ | `\Omega` | | |
+
+> 其余大写字母（$A$、$B$、$E$、$Z$、$H$、$I$、$K$、$M$、$N$、$O$、$P$、$T$、$X$）与拉丁字母同形，直接输入即可，不需要命令。
+>
+> 花体变体 `\varepsilon`、`\varphi`、`\vartheta` 等与标准形略有差别，国内外教材各有使用习惯，可自行统一。
+
+## 箭头
+右箭头 $\rightarrow$ :: `\rightarrow`
+<!--SR:!2026-11-30,4,270-->
+左箭头 $\leftarrow$ :: `\leftarrow`
+<!--SR:!2026-11-30,4,270-->
+推出 $\Rightarrow$ :: `\Rightarrow`
+<!--SR:!2026-11-30,4,270-->
+等价 $\Leftrightarrow$ :: `\Leftrightarrow`
+<!--SR:!2026-11-30,4,270-->
+
+```
+## 比较与关系
+小于等于 $\le$ :: `\le`
+大于等于 $\ge$ :: `\ge`
+约等于 $\approx$ :: `\approx`
+恒等于 $\equiv$ :: `\equiv`
+正比于 $\propto$ :: `\propto`
+远小于 $\ll$ :: `\ll`
+远大于 $\gg$ :: `\gg`
+
+## 集合与逻辑
+属于 $\in$ :: `\in`
+不属于 $\notin$ :: `\notin`
+子集 $\subset$ :: `\subset`
+并集 $\cup$ :: `\cup`
+交集 $\cap$ :: `\cap`
+空集 $\emptyset$ :: `\emptyset`
+任意 $\forall$ :: `\forall`
+存在 $\exists$ :: `\exists`
+逻辑与 $\land$ :: `\land`
+逻辑或 $\lor$ :: `\lor`
+逻辑非 $\neg$ :: `\neg`
+
+
+
+## 微积分与分析
+无穷 $\infty$ :: `\infty`
+偏导 $\partial$ :: `\partial`
+梯度 $\nabla$ :: `\nabla`
+积分 $\int$ :: `\int`
+环路积分 $\oint$ :: `\oint`
+极限 $\lim_{x \to 0}$ :: `\lim_{x \to 0}`
+连乘 $\prod_{i=1}^{n}$ :: `\prod_{i=1}^{n}`
+根号 $\sqrt{x}$ :: `\sqrt{x}`
+
+## 希腊字母
+阿尔法 $\alpha$ :: `\alpha`
+贝塔 $\beta$ :: `\beta`
+伽马 $\gamma$ :: `\gamma`
+德尔塔 $\Delta$ :: `\Delta`
+西塔 $\theta$ :: `\theta`
+拉姆达 $\lambda$ :: `\lambda`
+缪 $\mu$ :: `\mu`
+派 $\pi$ :: `\pi`
+西格马 $\sigma$ :: `\sigma`
+欧米伽 $\omega$ :: `\omega`
+
+## 其他常用
+省略号 $\cdots$ :: `\cdots`
+垂直 $\perp$ :: `\perp`
+平行 $\parallel$ :: `\parallel`
+角 $\angle$ :: `\angle`
+所以 $\therefore$ :: `\therefore`
+因为 $\because$ :: `\because`
+```
+
+---
+
 #flashcards
 ## 特殊字符
 波浪线 $\sim$ :: `\sim`
@@ -46,5 +144,9 @@ $$
 <!--SR:!2026-11-30,12,270-->
 乘法 $\times$ :: `\times`
 <!--SR:!2026-12-04,14,290-->
+点乘 $\cdot$ :: `\cdot`
+<!--SR:!2026-11-30,4,270-->
+除号 $\div$ :: `\div`
+<!--SR:!2026-11-30,4,270-->
 
 ---
