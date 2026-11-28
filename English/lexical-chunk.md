@@ -682,4 +682,4 @@
 - **例句**：
   - We're going on **vacation** to Hawaii next month.（我们下个月要去夏威夷度假。）
   - They **vacationed** in Italy for two weeks.（他们在意大利度了两周假。）
-<!--SR:!2026-11-26,16,290-->
+<!--SR:!2027-01-29,64,310-->

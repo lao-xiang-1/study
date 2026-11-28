@@ -337,7 +337,7 @@ In line with longstanding initiatives to expand its green spaces, New York City 
 We gratefully acknowledge IBM, which—through the MIT-IBM Watson AI Lab—contributed the computational resources necessary to conduct the experiments in this paper.
 ?
 我们衷心感谢 IBM——通过 MIT-IBM Watson AI Lab——为本论文中的实验提供了必要的计算资源。
-<!--SR:!2026-11-28,43,290-->
+<!--SR:!2027-04-02,125,290-->
 
 ---
 
@@ -572,7 +572,7 @@ To my surprise, the shows that moved me so deeply barely stirred anything in me 
 Looking back with older eyes, much of it strikes me as silly.
 ?
 以更成熟的眼光回望，其中许多内容在我看来都很幼稚。
-<!--SR:!2026-11-27,14,290-->
+<!--SR:!2027-01-23,57,310-->
 
 ---
 
@@ -580,7 +580,7 @@ Looking back with older eyes, much of it strikes me as silly.
 The plots are often strange, sometimes flatly inconsistent, because they were built to make the audience feel good first and to make sense second.
 ?
 这些剧情往往离奇，有时甚至前后完全矛盾，因为它们被设计成"先让观众看得爽，讲不讲得通还在其次"。
-<!--SR:!2026-11-28,15,290-->
+<!--SR:!2027-01-28,61,310-->
 
 ---
 
@@ -612,7 +612,7 @@ We're still bound by what the source actually gives us -- and the source can be 
 What we make of a character is filtered through a plot that, as I said, is often foolish.
 ?
 我们对一个角色的理解，是被情节过滤过的——而正如我所说，这些情节往往很愚蠢。
-<!--SR:!2026-11-28,15,290-->
+<!--SR:!2027-01-29,62,310-->
 
 ---
 
@@ -620,7 +620,7 @@ What we make of a character is filtered through a plot that, as I said, is often
 So the "perfection" was never really there; I was filling in the gaps myself.
 ?
 所以那份"完美"从来就不存在；不过是**我自己**把那些空白填满、脑补出来的罢了。
-<!--SR:!2026-11-28,15,290-->
+<!--SR:!2027-01-27,60,310-->
 
 ---
 
@@ -636,7 +636,7 @@ The years have carried me through a great deal, and I see the world differently 
 There is so much more to see, and it would be a shame to spend your life staring through a single small window.
 ?
 还有那么多东西值得去看，把一辈子都耗在盯着一扇小小的窗户上，实在是太可惜了。
-<!--SR:!2026-11-28,15,290-->
+<!--SR:!2027-01-30,63,310-->
 
 ---
 
@@ -646,7 +646,7 @@ There is so much more to see, and it would be a shame to spend your life staring
 I've come to appreciate how vast and complicated the world really is.
 ?
 我逐渐体会到，这个世界是多么广阔而复杂。
-<!--SR:!2026-11-27,14,290-->
+<!--SR:!2027-01-21,55,310-->
 
 ---
 
@@ -757,10 +757,10 @@ This customized approach aims to cater to individual preferences and enhance the
 ---
 
 #en/Sentence
-There is a risk of deepening societal beauty pressures and perpetuating unattainable beauty standards.
+There is a risk of deepening **societal** beauty pressures and perpetuating unattainable beauty standards.
 ?
 存在着加深社会审美压力、并使难以企及的审美标准长期延续下去的风险。
-<!--SR:!2026-11-27,7,250-->
+<!--SR:!2026-12-21,24,270-->
 
 ---
 
@@ -828,7 +828,7 @@ It was lower than I had expected.
 These are the people society approves of: energetic and outgoing at every moment.
 ?
 他们正是社会所认可的那类人：时时刻刻都精力充沛、开朗外向。
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-14,16,290-->
 
 ---
 
@@ -836,6 +836,6 @@ These are the people society approves of: energetic and outgoing at every moment
 Only by first figuring out what we really want can we pour our time and energy into it.
 ?
 只有先弄清楚自己真正想要什么，我们才能把时间和精力倾注其中。
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-14,16,290-->
 
 ---

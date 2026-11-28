@@ -52,7 +52,7 @@
 <!--SR:!2027-01-27,63,310-->
 
 #en/Phrase  asset bubble::资产泡沫
-<!--SR:!2026-11-26,16,290-->
+<!--SR:!2027-01-30,65,310-->
 
 #en/Phrase  excessive borrowing::过度借贷
 <!--SR:!2026-12-31,41,290-->
@@ -67,7 +67,7 @@
 <!--SR:!2027-01-17,54,310-->
 
 #en/Phrase  feel immune to::对……无动于衷；对……免疫
-<!--SR:!2026-11-26,16,290-->
+<!--SR:!2027-02-01,67,310-->
 
 #en/Phrase  bail sb out::救助某人；帮其摆脱困境（纾困）
 <!--SR:!2026-12-14,27,270-->
@@ -82,7 +82,7 @@
 <!--SR:!2026-11-29,16,290-->
 
 #en/Phrase  with older eyes::以更成熟的眼光；以年长者的视角
-<!--SR:!2026-11-27,14,290-->
+<!--SR:!2027-01-22,56,310-->
 
 #en/Phrase  strike sb as sth::给某人以……的印象；让某人觉得……
 <!--SR:!2026-12-16,25,270-->
@@ -94,7 +94,7 @@
 <!--SR:!2026-11-29,16,290-->
 
 #en/Phrase  project sth onto sb/sth::把……投射到……身上
-<!--SR:!2026-11-27,14,290-->
+<!--SR:!2027-01-22,56,310-->
 
 #en/Phrase  stay unspoiled::保持不受损；保持完美无瑕
 <!--SR:!2026-11-29,16,290-->
@@ -103,7 +103,7 @@
 <!--SR:!2026-12-30,38,290-->
 
 #en/Phrase  be filtered through::经过……的过滤/筛选
-<!--SR:!2026-11-27,14,290-->
+<!--SR:!2027-01-20,54,310-->
 
 #en/Phrase  fill in the gaps::填补空白；（凭想象）补全缺失的部分
 <!--SR:!2026-11-29,16,290-->
@@ -112,10 +112,10 @@
 <!--SR:!2026-12-15,24,270-->
 
 #en/Phrase  be caught up in::沉浸在……之中；卷入……
-<!--SR:!2026-11-27,14,290-->
+<!--SR:!2027-01-24,58,310-->
 
 #en/Phrase  mistake A for B::把 A 误认为 B
-<!--SR:!2026-11-28,15,290-->
+<!--SR:!2027-01-11,44,290-->
 
 #en/Phrase  come to appreciate::逐渐体会到；开始欣赏
 <!--SR:!2026-11-29,16,290-->
@@ -124,7 +124,7 @@
 <!--SR:!2026-12-15,25,270-->
 
 #en/Phrase  it would be a shame to do sth::做某事会很可惜
-<!--SR:!2026-11-28,15,290-->
+<!--SR:!2027-01-12,45,290-->
 
 #en/Phrase  put oneself in sb's shoes::设身处地；站在某人的立场（换位思考）
 <!--SR:!2026-11-30,12,270-->
@@ -138,11 +138,19 @@
 #en/Phrase  draw insights from::从……中汲取洞见；借鉴
 <!--SR:!2026-12-06,16,290-->
 
-#en/Phrase  along the lines of::类似于；与……大致相同
-<!--SR:!2026-11-26,8,250-->
+#en/Phrase  along the lines of
+?
+
+类似于；与……大致相同
+
+**例句**：
+- The government is planning a series of reforms along the lines of those proposed last year.（政府正计划推出一系列改革，与去年提出的那些改革大致相同。）
+- I couldn't remember his exact words, but he said something along those lines.（我记不清他的原话了，但他说的差不多就是这个意思。）
+<!--SR:!2026-12-24,28,270-->
+---
 
 #en/Phrase  in a variety of different forms::以多种多样的形式
-<!--SR:!2026-11-27,7,250-->
+<!--SR:!2026-12-21,24,270-->
 
 #en/Phrase  account for::解释；说明；考虑到
 <!--SR:!2026-12-06,16,290-->
@@ -214,6 +222,6 @@
 <!--SR:!2026-12-04,14,290-->
 
 #en/Phrase  approve of sb/sth::认可；赞同（某人/某事）
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-13,15,290-->
 
 
