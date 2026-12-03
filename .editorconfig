@@ -1,0 +1,25 @@
+root = true
+
+# 全仓库：UTF-8 + LF（与 .gitattributes 保持一致）
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# Markdown：行尾双空格是硬换行，不能自动裁掉
+[*.md]
+trim_trailing_whitespace = false
+
+[*.py]
+indent_size = 4
+
+[*.{json,yml,yaml}]
+indent_size = 2
+
+# 二进制附件不做文本处理
+[*.{png,jpg,jpeg,gif,webp,pdf,ttf,woff,woff2}]
+insert_final_newline = false
+trim_trailing_whitespace = false
