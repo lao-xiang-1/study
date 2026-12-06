@@ -494,7 +494,7 @@
 - **例句**：
   - The argument rests on the **premise** that people act rationally.（这个论证建立在「人会理性行事」这一前提上。）
   - His conclusion does not follow from his **premises**.（他的结论并不能从他的前提推出。）
-<!--SR:!2026-12-04,20,250-->
+<!--SR:!2027-01-24,51,250-->
 
 ---
 

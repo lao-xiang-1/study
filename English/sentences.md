@@ -11,14 +11,14 @@ The fact of comparing two or more things in order to show the differences betwee
 这不是 Koch公司 对不正当竞争的第一场官司了
 ?
 This wasn't Koch Industories' first brush with **complaints of improper competition**
-<!--SR:!2026-12-04,2,230-->
+<!--SR:!2026-12-11,7,250-->
 
 ---
 
 我们经常利用模型的失败来评估每个样本的难度。
 ?
 We often leverage model failures to assess per-sample hardness
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-19,15,290-->
 
 ---
 
@@ -55,7 +55,7 @@ I said the trick in the U.S. is to say China is already ahead and we're falling 
 Nick Land 在他的著作中谈到了这一点
 ?
 Nick Land speaks of this in his writings
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 
 ---
 
@@ -85,14 +85,14 @@ The project.dependencies table represents the dependencies that are used when up
 预测编码最初的动机之一在于其潜在的生物学合理性。
 ?
 One of the original motivations behind predivtive coding is its potential biological plausibility
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 
 ---
 
 如果你更倾向于将 N.O.M.A.D. 部署为“服务器”，并通过其他客户端来访问它，那么就完全不需要桌面环境了。
 ?
 There's no need for desktop environment if you'd rather setup N.O.M.A.D as a "server" and access it through other clients.
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 
 ---
 
@@ -106,7 +106,7 @@ It seems almost inevitable that North African economies will still be primarily 
 这些改革主要归功于一个人的坚定决心。
 ?
 The reforms owe a great deal to the revolution of one man.
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 
 ---
 
@@ -141,7 +141,7 @@ This information is typically reportable, in the sense that it can be put into w
 通常认为，有若干功能特性可将意识上可通达的信息与无意识加工区分开来
 ?
 Several functional properties are commonly held to distinguish consciously accessible information from unconscious processing.
-<!--SR:!2026-12-06,50,230-->
+<!--SR:!2026-12-31,25,210-->
 
 ---
 
@@ -157,7 +157,7 @@ Indeed, verbal report has often served as a primary empirical signature of consc
 它受自上而下的控制
 ?
 It is subject to top-down control.
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-19,15,290-->
 
 ---
 
@@ -236,7 +236,7 @@ The stage transition nightmare reveals the next floor's boss fight and Treasure 
 免疫水迹和地板尖刺
 ?
 Immune to creep and floor spikes
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 
 ---
 
@@ -288,7 +288,7 @@ The function returns the same results as the original, up to standard floating-p
 动画《罪恶王冠》在粉丝群体中或许褒贬参半，但100%的人都爱它的原声带。
 ?
 The anime Guilty Crown may have a 50/50 ratio of like and dislike in the fandom BUT 100% loves the OST
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 
 ---
 
@@ -414,7 +414,7 @@ As they proceed to pull 6 months worth of data out of thin air within 2 minutes.
 谢天谢地，我还以为只有我会用热视线杀人呢。
 ?
 Thank god I was starting to think that I was the only one that killed people with my heat vision.
-<!--SR:!2026-12-05,41,290-->
+<!--SR:!2027-05-19,165,310-->
 
 ---
 
@@ -637,21 +637,21 @@ The larger that number is, the more overall **agreement** there is between conne
 虽然我们可以对 Hopfield 网络加以推广、以容纳非对称的连接，但这样做会引入复杂性，并可能导致不稳定的行为。
 ?
 While we could generalize a Hopfield network to account for **asymmetric** connections, it would introduce complications and potentially unstable behavior.
-<!--SR:!2026-12-05,15,290-->
+<!--SR:!2026-12-12,7,270-->
 
 ---
 
 不过，我们可以从一个看似毫不相关的领域——分子生物学，尤其是被称为“Levinthal 悖论”的蛋白质折叠概念中汲取洞见。
 ?
 However, we can **draw insights from** a seemingly unrelated field of molecular biology and in particular, a concept known as Levinthal's paradox of protein folding.
-<!--SR:!2026-12-04,14,290-->
+<!--SR:!2027-01-14,41,290-->
 
 ---
 
 这是对大脑神经细胞如何通过放电模式来编码信息所做的一个简化类比。
 ?
 This is a simplified analogy of how nerve cells in the brain encode information through **patterns of firing**.
-<!--SR:!2026-12-06,16,290-->
+<!--SR:!2027-01-20,45,290-->
 
 ---
 
@@ -709,7 +709,7 @@ There is a risk of deepening **societal** beauty pressures and perpetuating unat
 此外，AI 驱动的美颜滤镜和修图工具可能导致自我认知的扭曲，并助长对身体的不满。
 ?
 Additionally, AI-powered beauty filters and editing tools can lead to distorted self-perception and contribute to body dissatisfaction.
-<!--SR:!2026-12-05,15,290-->
+<!--SR:!2027-02-03,59,310-->
 
 ---
 
@@ -718,42 +718,42 @@ Additionally, AI-powered beauty filters and editing tools can lead to distorted 
 我说“大概”是因为我从未去看过医生——这个判断只是凭我自己的感觉下的。
 ?
 I say "probably" because I never went to see a doctor -- the judgement is based on my own sense of things.
-<!--SR:!2026-12-06,16,290-->
+<!--SR:!2027-01-21,46,290-->
 
 ---
 
 以更成熟的眼光回望，这些理由没有一个是正确的——大多只是凭空想象，与现实毫无关系。
 ?
 Looking back with older eyes, none of them were right -- most were imaginary and had nothing to do with reality.
-<!--SR:!2026-12-04,14,290-->
+<!--SR:!2027-01-28,55,310-->
 
 ---
 
 这给我增添了更多压力，也逼得我不得不花更多时间待在学校。
 ?
 It added more pressure and forced me to spend more time at school.
-<!--SR:!2026-12-06,16,290-->
+<!--SR:!2027-02-11,67,310-->
 
 ---
 
 到了第三年，我连以前觉得轻松的作业都难以完成，也发现自己很难在课堂上集中注意力。
 ?
 In my third year, I had trouble finishing homework that had once been easy for me, and I found it hard to stay focused in class.
-<!--SR:!2026-12-05,15,290-->
+<!--SR:!2027-02-06,63,310-->
 
 ---
 
 事实上，如果我没记错的话，我当时只排在第十名。
 ?
 In fact, if I remembered correctly, I was only ranked tenth.
-<!--SR:!2026-12-04,14,290-->
+<!--SR:!2027-01-30,57,310-->
 
 ---
 
 这比我预期的要低。
 ?
 It was lower than I had expected.
-<!--SR:!2026-12-05,15,290-->
+<!--SR:!2027-02-04,61,310-->
 
 ---
 
@@ -783,14 +783,14 @@ For thousands of years, donkeys **have been** critical for propelling human civi
 如果这听起来有点夸张，那不妨这样想：代表约 3000 名电影工作者的工会——美术指导工会已经暂停了一项培训计划，并发表声明解释说：“我们无法凭良心鼓励你们从事我们这个行业。”
 ?
 If that sounds melodramatic, consider this: The Art Directors Guild, a labor union representing about 3,000 film workers, has suspended a training program and issued a statement explaining that "we cannot in good conscience encourage you to pursue our profession."
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 
 ---
 
 自 20 世纪 50 年代以来，影视制作一直在从好莱坞流失，但其后果从未像现在这样明显。
 ?
 Production has been slipping away from Hollywood since the 1950s, but the effects have never been more apparent than at present.
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-16,12,270-->
 
 ---
 
@@ -818,7 +818,7 @@ If productions in Southern California dip below a critical level for too long, t
 如果我们无法提供一支雄厚的本地电影工作者、出镜人才以及支撑娱乐业的本地企业队伍，说服制片厂来此拍摄就会变得更加困难。
 ?
 Persuading studios to film here would become much more challenging if we couldn't offer a deep bench of local film workers, on-screen talent and local businesses that support the entertainment industry.
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-16,12,270-->
 
 ---
 
@@ -832,56 +832,98 @@ These agencies and other government bodies should dramatically improve incentive
 约翰·里思爵士说，它将终结“精神上的孤立”，并欣喜地说：“无论有多少万人正在收听都无关紧要，总还有足够的留给其他人……天才与愚人、富人与穷人，都在同时收听。”
 ?
 Sir John Reith said that it would end "isolation of the spirit" and rejoiced: "It does not matter how many thousands may be listening, there is always enough for others...the genius and the fool, the wealthy and the poor listen simultaneously."
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-12,8,250-->
 
 ---
 
 在两次大战之间，这项技术创新造就了一种新的民族意识。
 ?
 Between two great wars this technological innovation built a new kind of national consciousness.
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-16,10,270-->
 
 ---
 
 她取材于书信、日记和小说，以及温妮弗雷德·吉尔 1939 年那本逐字记录受众调查的田野笔记。
 ?
 She draws on letters, diaries and fiction, and a 1939 field notebook of verbatim audience research by Winifred Gill.
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,12,270-->
 
 ---
 
 一位女士说，自从无线电出现后，街头斗殴变少了，但人们停下来“倚着扫帚柄闲聊”的时候也变少了。
 ?
 A woman says there have been fewer street fights since the arrival of the wireless but also less stopping and "talking on the brush handle".
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-17,11,270-->
 
 ---
 
 确实，在数字化之前的八十多年里，线性的语音广播带来了“意外之喜”这份礼物，为一段驾车旅程或枯燥的体力活随机增添生趣。
 ?
 True: for more than 80 pre-digital years, linear speech broadcasting brought the gift of serendipity, random enlivening of a car journey or dull manual task.
-<!--SR:!2026-12-04,2,230-->
+<!--SR:!2026-12-11,7,250-->
 
 ---
 
 在我自己那本关于广播的书中，我记录了这样一次驾车经历：“我听完了新闻，学了些 17 世纪的历史，还被一档质朴无华的节目令人吃惊地科普了一番听诊器的历史。”
 ?
 In my own book about radio I recorded how, on one drive: "I caught up with the news, learnt some 17th-century history, and was startlingly educated by an unpretentious programme on the history of the stethoscope."
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-13,7,250-->
 
 ---
 
 戴着耳机随便听点什么去散步固然美妙，但无限的选择却鼓励我们蜷缩进小众兴趣和与自己观点相合的信条之中。
 ?
 And while it is wonderful to take a walk with anything in your headphones, infinite choice encourages us to shrink into niche interests and sympathetic beliefs.
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,12,270-->
 
 ---
 
 但发明塑造着我们所有人，当技术—社会习惯真的发生变化时，值得去留意，并思考是该稍加控制，还是保护年幼者。
 ?
 But inventions shape all of us and it is worth noticing when techno-social habits do change, and asking whether to control them a bit or shield the youngest.
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-15,9,250-->
+
+---
+
+他分析过的一些树木，年轮中留有 20 多道火烧疤痕。
+?
+Some of the trees he analyzed **bore** more than 20 fire scars among their **rings**.
+<!--SR:!2026-12-07,3,250-->
+
+---
+
+NAFSN 的各采样点所经历的火灾次数，不足在无灭火干预情况下本应发生次数的四分之一。
+?
+The NAFSN sites experienced less than a quarter of the number of fires that would have been expected without fire suppression.
+<!--SR:!2026-12-08,4,270-->
+
+---
+
+这一缺口证明了现代消防工作的有效性。
+?
+This **deficit** is a testament to the effectiveness of modern firefighting.
+<!--SR:!2026-12-08,4,270-->
+
+---
+
+然而，灭火与气候变化的共同后果，已经削弱了人类抑制火灾的能力，尤其是那些在最危险天气条件下燃起的火灾。
+?
+"Yet the combined consequences of suppression and climate change have eroded humanity's ability to suppress fires, particularly those that **ignite** under the most dangerous weather conditions."
+<!--SR:!2026-12-07,3,250-->
+
+---
+
+马丁负责监督使用所谓的“计划烧除”，以增强景观的韧性。
+?
+Martin **oversaw** the use of **what is known as** prescribed burns to make the landscape more resilient.
+<!--SR:!2026-12-08,4,270-->
+
+---
+
+这类火经过精心规划，并在天气条件使火势易于控制的时段有意点燃，有助于清除这座重要公园设施周边堆积的部分可燃物。
+?
+These fires were carefully planned and intentionally ignited during periods when weather kept the blazes easy to control, and helped eliminate some of the fuel that had built up around the important park's facilities.
+<!--SR:!2026-12-08,2,230-->
 
 ---
 
