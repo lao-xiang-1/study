@@ -302,7 +302,7 @@ A local stdio server is a program Claude Code starts as a subprocess on your mac
 从一个或多个网页获取内容，并递归地跟随链接。
 ?
 Fetch content from one or more web pages, following links recursively.
-<!--SR:!2026-12-07,54,310-->
+<!--SR:!2027-07-27,232,330-->
 
 ---
 
@@ -888,7 +888,7 @@ But inventions shape all of us and it is worth noticing when techno-social habit
 他分析过的一些树木，年轮中留有 20 多道火烧疤痕。
 ?
 Some of the trees he analyzed **bore** more than 20 fire scars among their **rings**.
-<!--SR:!2026-12-07,3,250-->
+<!--SR:!2026-12-18,11,270-->
 
 ---
 
@@ -909,7 +909,7 @@ This **deficit** is a testament to the effectiveness of modern firefighting.
 然而，灭火与气候变化的共同后果，已经削弱了人类抑制火灾的能力，尤其是那些在最危险天气条件下燃起的火灾。
 ?
 "Yet the combined consequences of suppression and climate change have eroded humanity's ability to suppress fires, particularly those that **ignite** under the most dangerous weather conditions."
-<!--SR:!2026-12-07,3,250-->
+<!--SR:!2026-12-17,10,270-->
 
 ---
 
