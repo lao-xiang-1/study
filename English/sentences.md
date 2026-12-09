@@ -133,8 +133,8 @@ In this file only stateless layers are implemented as they don't need any partic
 
 这类信息通常是可报告的，即可应要求用语言表达出来
 ?
-This information is typically reportable, in the sense that it can be put into words on request.
-<!--SR:!2026-12-08,57,270-->
+This information is typically reportable, **in the sense that** it can be put into words on request.
+<!--SR:!2027-07-11,215,290-->
 
 ---
 
@@ -407,7 +407,7 @@ Now those years are far behind me, and the details have grown soft at the edges.
 ?
 "It's so over."
 As they proceed to pull 6 months worth of data out of thin air within 2 minutes.
-<!--SR:!2026-12-08,41,290-->
+<!--SR:!2026-12-28,20,270-->
 
 ---
 
@@ -658,7 +658,7 @@ This is a simplified analogy of how nerve cells in the brain encode information 
 一旦权重固定下来，微调神经元的状态、使它们与权重更加一致，就相当于沿着能量曲面往下滑动。
 ?
 Once the weights are fixed, **tweaking** the states of neurons to bring them into greater agreement with the weights corresponds to descending along the energy surface.
-<!--SR:!2026-12-08,13,230-->
+<!--SR:!2027-01-19,42,250-->
 
 ---
 
@@ -895,14 +895,14 @@ Some of the trees he analyzed **bore** more than 20 fire scars among their **rin
 NAFSN 的各采样点所经历的火灾次数，不足在无灭火干预情况下本应发生次数的四分之一。
 ?
 The NAFSN sites experienced less than a quarter of the number of fires that would have been expected without fire suppression.
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-19,11,270-->
 
 ---
 
 这一缺口证明了现代消防工作的有效性。
 ?
 This **deficit** is a testament to the effectiveness of modern firefighting.
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-20,12,270-->
 
 ---
 
@@ -916,14 +916,14 @@ This **deficit** is a testament to the effectiveness of modern firefighting.
 马丁负责监督使用所谓的“计划烧除”，以增强景观的韧性。
 ?
 Martin **oversaw** the use of **what is known as** prescribed burns to make the landscape more resilient.
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-19,11,270-->
 
 ---
 
 这类火经过精心规划，并在天气条件使火势易于控制的时段有意点燃，有助于清除这座重要公园设施周边堆积的部分可燃物。
 ?
 These fires were carefully planned and intentionally ignited during periods when weather kept the blazes easy to control, and helped eliminate some of the fuel that had built up around the important park's facilities.
-<!--SR:!2026-12-08,2,230-->
+<!--SR:!2026-12-13,5,230-->
 
 ---
 
