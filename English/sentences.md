@@ -316,7 +316,7 @@ It bore witness to her efforts
 即便没有那本书，我仍然顺利读完了大学接下来的三年。而且，说到底，带我走到那一步的并不是那本字典——真的不是。
 ?
 I still made it through the next three years of college, even without the book. And it wasn’t, ultimately, the dictionary that got me there — not really.
-<!--SR:!2026-12-10,57,310-->
+<!--SR:!2027-06-05,177,310-->
 
 ---
 
