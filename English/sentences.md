@@ -11,7 +11,7 @@ The fact of comparing two or more things in order to show the differences betwee
 这不是 Koch公司 对不正当竞争的第一场官司了
 ?
 This wasn't Koch Industories' first brush with **complaints of improper competition**
-<!--SR:!2026-12-11,7,250-->
+<!--SR:!2027-01-06,26,270-->
 
 ---
 
@@ -860,7 +860,7 @@ A woman says there have been fewer street fights since the arrival of the wirele
 确实，在数字化之前的八十多年里，线性的语音广播带来了“意外之喜”这份礼物，为一段驾车旅程或枯燥的体力活随机增添生趣。
 ?
 True: for more than 80 pre-digital years, linear speech broadcasting brought the gift of serendipity, random enlivening of a car journey or dull manual task.
-<!--SR:!2026-12-11,7,250-->
+<!--SR:!2026-12-29,18,250-->
 
 ---
 

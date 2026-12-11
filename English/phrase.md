@@ -10,7 +10,7 @@ drop-in replacement::直接替换；即插即用替代品
 <!--SR:!2026-12-30,75,290-->
 
 assume a role::承担责任
-<!--SR:!2026-12-11,58,310-->
+<!--SR:!2027-08-17,249,330-->
 
 have something to do with sth. :: 与 sth. 有关
 <!--SR:!2027-01-10,59,310-->
@@ -281,7 +281,7 @@ dull manual task::枯燥的体力活
 shrink into niche interests::退缩到小众兴趣之中
 <!--SR:!2026-12-21,15,290-->
 sympathetic beliefs::与自己观点相合的信条
-<!--SR:!2026-12-11,7,250-->
+<!--SR:!2027-01-05,25,270-->
 a hundred years on::一百年之后
 <!--SR:!2026-12-17,11,270-->
 the art of mere listening::单纯倾听的艺术
@@ -325,4 +325,6 @@ go up in smoke::化为乌有；被烧毁
 <!--SR:!2026-12-24,16,290-->
 
 shift::轮班
+<!--SR:!2026-12-15,4,270-->
 associate::同事；专员
+<!--SR:!2026-12-15,4,270-->

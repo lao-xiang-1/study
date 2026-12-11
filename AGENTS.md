@@ -54,6 +54,7 @@ Claude Code 通过 `CLAUDE.md` 里的 `@AGENTS.md` 导入本文件；OpenCode / 
 - 原始素材（PDF / OCR 输出）保留 `xxx.pdf_by_PaddleOCR-VL-1.6.md` 这类带来源的名字，便于回溯。
 - 图片放**就近的** `assets/`，命名两类都接受：`Pasted image YYYYMMDDHHMMSS.png`（插件自动）和 `笔记名-图4-10.jpg`（手工/批量下载）。
 - 图片放**就近的** `assets/`，链接写**相对当前笔记**的路径：同目录笔记用 `![](assets/xxx.png)`，`attachment/`、`例题/` 里用 `![](../assets/xxx.png)`。少数早期笔记残留 `/课程/assets/...` 或 `![[xxx.png]]`，改到那篇时顺手统一成相对路径。
+- 笔记开头的链接块：`**链接**：` + 有序列表的 Markdown 相对链接（如 `1. [MATLAB 实现](attachment/MATLAB%20实现.md)`），路径相对当前笔记，含空格用 `%20` 编码。
 
 ## 4. 排版规范
 
