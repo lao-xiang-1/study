@@ -68,7 +68,7 @@ $$
 左箭头 $\leftarrow$ :: `\leftarrow`
 <!--SR:!2026-12-15,15,290-->
 推出 $\Rightarrow$ :: `\Rightarrow`
-<!--SR:!2026-12-12,12,270-->
+<!--SR:!2027-01-24,43,290-->
 等价 $\Leftrightarrow$ :: `\Leftrightarrow`
 <!--SR:!2026-12-15,15,290-->
 

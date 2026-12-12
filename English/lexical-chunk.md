@@ -614,7 +614,7 @@
 - **例句**：
   - The role has a **dual** purpose: teaching and research.（这个岗位有双重目的：教学与研究。）
   - Some languages have a **dual** form distinct from the plural.（有些语言有区别于复数的双数形式。）
-<!--SR:!2026-12-12,28,270-->
+<!--SR:!2027-02-26,76,270-->
 
 ---
 

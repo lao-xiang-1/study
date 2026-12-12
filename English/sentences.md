@@ -637,7 +637,7 @@ The larger that number is, the more overall **agreement** there is between conne
 虽然我们可以对 Hopfield 网络加以推广、以容纳非对称的连接，但这样做会引入复杂性，并可能导致不稳定的行为。
 ?
 While we could generalize a Hopfield network to account for **asymmetric** connections, it would introduce complications and potentially unstable behavior.
-<!--SR:!2026-12-12,7,270-->
+<!--SR:!2027-01-01,20,270-->
 
 ---
 
@@ -804,7 +804,7 @@ Other regions in the United States, Canada and Europe have steadily increased in
 让我们得以维持下去的是“峰值电视”——流媒体服务激增所催生的内容过剩。
 ?
 We were kept afloat by "peak TV" — the glut of content that was required by the explosion of streaming services.
-<!--SR:!2026-12-12,9,250-->
+<!--SR:!2027-01-04,23,250-->
 
 ---
 
@@ -832,7 +832,7 @@ These agencies and other government bodies should dramatically improve incentive
 约翰·里思爵士说，它将终结“精神上的孤立”，并欣喜地说：“无论有多少万人正在收听都无关紧要，总还有足够的留给其他人……天才与愚人、富人与穷人，都在同时收听。”
 ?
 Sir John Reith said that it would end "isolation of the spirit" and rejoiced: "It does not matter how many thousands may be listening, there is always enough for others...the genius and the fool, the wealthy and the poor listen simultaneously."
-<!--SR:!2026-12-12,8,250-->
+<!--SR:!2027-01-08,27,270-->
 
 ---
 
