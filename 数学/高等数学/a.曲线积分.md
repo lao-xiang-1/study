@@ -60,7 +60,7 @@ $$ \int_L f(x,y)\,\mathrm{d}s=\int_\alpha^\beta f[\varphi(t),\psi(t)]\sqrt{\varp
 - $\sqrt{\varphi'^2(t)+\psi'^2(t)}$ 可以看作**长度变化的速度**。
 
 >计算对弧长的曲线积分 $\int_L f(x,y)\,\mathrm{d}s$ 时，只要把 $x,y,\mathrm{d}s$ 依次换为 $\varphi(t),\psi(t),\sqrt{\varphi'^2(t)+\psi'^2(t)}\,\mathrm{d}t$，然后从 $\alpha$ 到 $\beta$ 作定积分就行了。
-<!--SR:!2026-12-13,11,270-->
+<!--SR:!2027-01-23,41,290-->
 
 ---
 
@@ -116,7 +116,7 @@ $$ \int_L f(x,y)\,\mathrm{d}s=\int_{x_0}^{X}f[x,\psi(x)]\sqrt{1+\psi'^2(x)}\,\ma
 $$ x=\varphi(y)\quad(y_0\leqslant y\leqslant Y) $$
 给出，那么有
 $$ \int_L f(x,y)\,\mathrm{d}s=\int_{y_0}^{Y}f[\varphi(y),y]\sqrt{1+\varphi'^2(y)}\,\mathrm{d}y\quad(y_0<Y). \tag*{(1-3)} $$
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-30,46,290-->
 
 ---
 

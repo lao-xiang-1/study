@@ -4,7 +4,7 @@
 为了比较一个或多个东西而做的事情
 ?
 The fact of comparing two or more things in order to show the differences between them
-<!--SR:!2026-12-14,11,270-->
+<!--SR:!2027-01-25,42,290-->
 
 ---
 
@@ -39,7 +39,7 @@ we found that a non-trivial fraction of failed questions are, in fact, solvable 
 你的模型之所以失败，是因为它被困在随机采样中。
 ?
 Your model failed them because it's stuck in stochastic sampling
-<!--SR:!2026-12-14,11,270-->
+<!--SR:!2027-01-26,43,290-->
 
 ---
 
@@ -48,7 +48,7 @@ Your model failed them because it's stuck in stochastic sampling
 A Chinese researcher told me the trick to getting big research funding in China: say the U.S. is way ahead and China will never catch up without more investment.
 I said the trick in the U.S. is to say China is already ahead and we're falling behind.
 **Apparently** this keeps money flowing on both sides. Whether it keeps the science flowing is another question
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-28,44,290-->
 
 ---
 
@@ -62,14 +62,14 @@ Nick Land speaks of this in his writings
 “不过浅色模式也挺好的，说来有趣，跟深色模式相比，它反而不会触发我的偏头痛。”
 ?
 light mode is cool though, it helps me not triggering my migraine compared to dark mode funnily enough
-<!--SR:!2026-12-14,11,270-->
+<!--SR:!2027-01-24,41,290-->
 
 ---
 
 依赖源（Dependency sources）支持`project.dependencies`标准所不支持的常见模式
 ?
 Dependency sources add support for common patterns that are not supported by the `project.dependency` standard
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-29,45,290-->
 
 ---
 
@@ -78,7 +78,7 @@ Dependency sources add support for common patterns that are not supported by the
 `project.dependencies` 表格表示上传到 PyPI 或构建 wheel 时所使用的依赖项。
 ?
 The project.dependencies table represents the dependencies that are used when uploading to PyPI or building a wheel.
-<!--SR:!2026-12-13,10,270-->
+<!--SR:!2027-01-20,38,290-->
 
 ---
 
@@ -99,7 +99,7 @@ There's no need for desktop environment if you'd rather setup N.O.M.A.D as a "se
 北非经济体似乎几乎不可避免地将仍以欧洲为主要导向。
 ?
 It seems almost inevitable that North African economies will still be primarily oriented torwards Europe.
-<!--SR:!2026-12-14,11,270-->
+<!--SR:!2027-01-24,41,290-->
 
 ---
 
@@ -164,7 +164,7 @@ It is subject to top-down control.
 在推断过程中，首先利用当前网络状态计算所有预测误差和反馈项，然后才对隐变量 $\mathbf{x}^{(l)}$ 进行更新。
 ?
 During inference, all prediction errors and feedback terms are computed first using the current network state, and only then are the latent variables $x^{(l)}$ updated.
-<!--SR:!2026-12-14,11,270-->
+<!--SR:!2027-01-25,42,290-->
 
 ---
 
@@ -222,14 +222,14 @@ This, however, implies that if a duplicate reference is present in the pytree, t
 ICLR 2027 决定把全文截止日期定在 9 月 16 日
 ?
 ICLR 2027 decided to have the full paper deadline on Sep 16
-<!--SR:!2026-12-13,10,270-->
+<!--SR:!2027-01-20,38,290-->
 
 ---
 
 层间过渡噩梦会揭示下一层的Boss战和宝物房道具
 ?
 The stage transition nightmare reveals the next floor's boss fight and Treasure Room item
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-31,47,290-->
 
 ---
 
@@ -345,7 +345,7 @@ Fill the bracketed placeholders; keep the headings and table columns as shown.
 ?
 A better mental model is to think of the column index as
 coming last and the row index as second to last.
-<!--SR:!2026-12-15,60,310-->
+<!--SR:!2027-06-19,186,310-->
 
 ---
 
@@ -398,7 +398,7 @@ While other programming languages mostly work with numbers one at a time, matlab
 如今那些岁月早已远在我身后，其中的细节也已在边缘处渐渐变得模糊。
 ?
 Now those years are far behind me, and the details have grown soft at the edges.
-<!--SR:!2026-12-13,44,290-->
+<!--SR:!2027-01-04,22,270-->
 
 ---
 
@@ -762,21 +762,21 @@ It was lower than I had expected.
 他们正是社会所认可的那类人：时时刻刻都精力充沛、开朗外向。
 ?
 These are the people society approves of: energetic and outgoing at every moment.
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-18,66,310-->
 
 ---
 
 只有先弄清楚自己真正想要什么，我们才能把时间和精力倾注其中。
 ?
 Only by first figuring out what we really want can we pour our time and energy into it.
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-01-29,46,290-->
 
 ---
 
 几千年来，驴一直是推动人类文明前进的关键力量。
 ?
 For thousands of years, donkeys **have been** critical for propelling human civilizations forward.
-<!--SR:!2026-12-14,11,270-->
+<!--SR:!2027-01-23,40,290-->
 
 ---
 
@@ -790,14 +790,14 @@ If that sounds melodramatic, consider this: The Art Directors Guild, a labor uni
 自 20 世纪 50 年代以来，影视制作一直在从好莱坞流失，但其后果从未像现在这样明显。
 ?
 Production has been slipping away from Hollywood since the 1950s, but the effects have never been more apparent than at present.
-<!--SR:!2026-12-16,12,270-->
+<!--SR:!2027-02-01,47,290-->
 
 ---
 
 美国其他地区以及加拿大和欧洲都在稳步加大激励力度，以吸引电视节目和电影制作，把加州远远甩在后面。
 ?
 Other regions in the United States, Canada and Europe have steadily increased incentives to attract TV shows and movies, leaving California in the dust.
-<!--SR:!2026-12-13,10,270-->
+<!--SR:!2027-01-08,26,270-->
 
 ---
 
@@ -811,21 +811,21 @@ We were kept afloat by "peak TV" — the glut of content that was required by th
 如果南加州的制作项目长期低于某个关键水平，该行业的核心人才就会连同巨额收入一起流失。
 ?
 If productions in Southern California dip below a critical level for too long, the industry's essential talent will drift away along with enormous sums of revenue.
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-16,32,270-->
 
 ---
 
 如果我们无法提供一支雄厚的本地电影工作者、出镜人才以及支撑娱乐业的本地企业队伍，说服制片厂来此拍摄就会变得更加困难。
 ?
 Persuading studios to film here would become much more challenging if we couldn't offer a deep bench of local film workers, on-screen talent and local businesses that support the entertainment industry.
-<!--SR:!2026-12-16,12,270-->
+<!--SR:!2027-02-01,47,290-->
 
 ---
 
 这些机构及其他政府部门应该大幅提高激励力度，以留住现有的剧集，并把新的制作项目吸引到洛杉矶来。
 ?
 These agencies and other government bodies should dramatically improve incentives to keep our current shows and attract new productions to Los Angeles.
-<!--SR:!2026-12-13,10,270-->
+<!--SR:!2027-01-19,37,290-->
 
 ---
 
@@ -839,7 +839,7 @@ Sir John Reith said that it would end "isolation of the spirit" and rejoiced: "I
 在两次大战之间，这项技术创新造就了一种新的民族意识。
 ?
 Between two great wars this technological innovation built a new kind of national consciousness.
-<!--SR:!2026-12-16,10,270-->
+<!--SR:!2027-01-22,37,290-->
 
 ---
 
@@ -867,7 +867,7 @@ True: for more than 80 pre-digital years, linear speech broadcasting brought the
 在我自己那本关于广播的书中，我记录了这样一次驾车经历：“我听完了新闻，学了些 17 世纪的历史，还被一档质朴无华的节目令人吃惊地科普了一番听诊器的历史。”
 ?
 In my own book about radio I recorded how, on one drive: "I caught up with the news, learnt some 17th-century history, and was startlingly educated by an unpretentious programme on the history of the stethoscope."
-<!--SR:!2026-12-13,7,250-->
+<!--SR:!2027-01-07,25,270-->
 
 ---
 
@@ -881,7 +881,7 @@ And while it is wonderful to take a walk with anything in your headphones, infin
 但发明塑造着我们所有人，当技术—社会习惯真的发生变化时，值得去留意，并思考是该稍加控制，还是保护年幼者。
 ?
 But inventions shape all of us and it is worth noticing when techno-social habits do change, and asking whether to control them a bit or shield the youngest.
-<!--SR:!2026-12-15,9,250-->
+<!--SR:!2027-01-07,23,250-->
 
 ---
 
@@ -923,7 +923,102 @@ Martin **oversaw** the use of **what is known as** prescribed burns to make the 
 这类火经过精心规划，并在天气条件使火势易于控制的时段有意点燃，有助于清除这座重要公园设施周边堆积的部分可燃物。
 ?
 These fires were carefully planned and intentionally ignited during periods when weather kept the blazes easy to control, and helped eliminate some of the fuel that had built up around the important park's facilities.
-<!--SR:!2026-12-13,5,230-->
+<!--SR:!2026-12-25,12,230-->
+
+---
+
+## 句子 129–136
+
+许多人连报纸都不看，看杂志就更是一种奢求了。
+?
+Many skip newspapers, and magazines are a stretch
+<!--SR:!2026-12-18,3,250-->
+
+---
+
+实在没办法的时候，他们可能会在长途飞行前随手拿本商业书，指望它像菜谱一样，提供一套万无一失的配方。
+?
+At a pinch, they might pick up a business book before a long flight, in the hope that, like a cookbook, it will provide a foolproof recipe.
+<!--SR:!2026-12-18,3,250-->
+
+---
+
+但在这些狭窄的兴趣水池之外，还有一片广阔的海洋在等着你，那里满是蓄势待发的想法、精神的冒险和想象力的焕新。
+?
+But outside those narrow pools of interest, a vast ocean awaits, bountiful with simmering ideas, mental adventure and imaginative refreshment.
+<!--SR:!2026-12-18,3,250-->
+
+---
+
+一首诗描绘出一幅现实的图景，一种“瞥见的替代方案”，它与你自己所见的现实构成矛盾，矛盾可小可大。
+?
+A poem draws a picture of reality, a "glimpsed alternative" that sets up a contradiction with your own, in ways little and large.
+<!--SR:!2026-12-18,3,250-->
+
+---
+
+我们正处在一个科普写作的黄金时代，这些作品如此清晰易懂，就连外行读者也能享受发现过程的那种不可预测性。
+?
+We are living through a golden age of science writing, so lucid and accessible that even lay readers can relish the unpredictability of discovery.
+<!--SR:!2026-12-19,4,270-->
+
+---
+
+那就站到科学家的立场上，看看突破在多大程度上源自偶然、冲突和纯粹的脑力耐力。
+?
+Stand in the shoes of scientists and witness the degree to which breakthroughs emerge from accidents, conflict and sheer mental stamina.
+<!--SR:!2026-12-18,3,250-->
+
+---
+
+设身处地站在他人的立场上，会精细地调校我们的社会理解力。
+?
+Standing in the shoes of others fine tunes our social understanding
+<!--SR:!2026-12-19,4,270-->
+
+---
+
+研究还发现，阅读能让我们更乐于助人、减少偏见，甚至延年益寿——而如果手里有一本好书，这份长寿我们会享受得更加充分。
+?
+Reading has also been found to make us more helpful, to reduce bias, and even to increase longevity — something we will enjoy **all the more** if we have a good book in our hands.
+<!--SR:!2026-12-18,3,250-->
+
+---
+
+## 句子 137–141
+
+追溯这一术语的历史，我们可以看到“科学素养”的定义如何随时间推移而不断变化，这使得在确定科学教育目标时更加众说纷纭、莫衷一是。
+?
+Tracing the history of the term, we can see how the definition of scientific literacy has shifted over time, muddying the waters when it comes to determining the goals of science education.
+<!--SR:!2026-12-18,3,250-->
+
+---
+
+重回那一版本的科学素养——它更注重教授科学是什么、如何运作，而不那么注重记忆科学事实——似乎正是当今社会迫切需要的东西。
+?
+A return to that version of scientific literacy, which focused more on teaching what science is and how it works and less on memorizing scientific facts, seems like something society today desperately needs.
+<!--SR:!2026-12-18,3,250-->
+
+---
+
+教育工作者提出了让高中学生完成详细的实验室练习的主张，他们认为这种练习之所以有益，主要是因为它能增强逻辑推理能力和观察能力。
+?
+Educators advanced the idea of having students complete detailed laboratory exercises in high schools in the belief that such work was beneficial primarily as a way to enhance logical reasoning and observational skills.
+<!--SR:!2026-12-18,3,250-->
+
+---
+
+直到 20 世纪 40 年代“科学素养”这一说法出现，科学才拥有了它所需要的那个强有力的口号，足以引起公众关注，并使改善科学教育成为一项重要的国家目标。
+?
+It wasn't until the phrase "scientific literacy" came along in the 1940s that science had the formidable slogan it needed to command public attention and make improving science education an important national goal.
+<!--SR:!2026-12-18,3,250-->
+
+---
+
+美国对科学素养的高度关注，最初源于科学技术在第二次世界大战中的关键作用，以及人们所认为的美国士兵素质上的欠缺。
+?
+The intense focus on scientific literacy in the United States originally grew out of the critical role of science and technology during World War II, as well as the perceived deficiencies of American soldiers.
+<!--SR:!2026-12-18,3,250-->
 
 ---
 
