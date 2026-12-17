@@ -215,7 +215,7 @@ A typical ICLR paper involves significantly more work than goes into a course pr
 然而，这意味着如果 pytree 中存在重复引用，该函数会被应用到该引用的每一次出现（因此可能在同一节点上被多次调用），在设计该函数时必须考虑到这一点。
 ?
 This, however, implies that if a duplicate reference is present in the pytree, the function will be applied to each occurrence of the reference (so multiple times on the same node), which must be taken into account when designing the function.
-<!--SR:!2026-12-17,55,250-->
+<!--SR:!2027-05-02,136,250-->
 
 ---
 
@@ -846,14 +846,14 @@ Between two great wars this technological innovation built a new kind of nationa
 她取材于书信、日记和小说，以及温妮弗雷德·吉尔 1939 年那本逐字记录受众调查的田野笔记。
 ?
 She draws on letters, diaries and fiction, and a 1939 field notebook of verbatim audience research by Winifred Gill.
-<!--SR:!2026-12-17,12,270-->
+<!--SR:!2027-02-02,47,290-->
 
 ---
 
 一位女士说，自从无线电出现后，街头斗殴变少了，但人们停下来“倚着扫帚柄闲聊”的时候也变少了。
 ?
 A woman says there have been fewer street fights since the arrival of the wireless but also less stopping and "talking on the brush handle".
-<!--SR:!2026-12-17,11,270-->
+<!--SR:!2027-01-27,41,290-->
 
 ---
 
@@ -874,7 +874,7 @@ In my own book about radio I recorded how, on one drive: "I caught up with the n
 戴着耳机随便听点什么去散步固然美妙，但无限的选择却鼓励我们蜷缩进小众兴趣和与自己观点相合的信条之中。
 ?
 And while it is wonderful to take a walk with anything in your headphones, infinite choice encourages us to shrink into niche interests and sympathetic beliefs.
-<!--SR:!2026-12-17,12,270-->
+<!--SR:!2027-02-02,47,290-->
 
 ---
 
@@ -909,7 +909,7 @@ This **deficit** is a testament to the effectiveness of modern firefighting.
 然而，灭火与气候变化的共同后果，已经削弱了人类抑制火灾的能力，尤其是那些在最危险天气条件下燃起的火灾。
 ?
 "Yet the combined consequences of suppression and climate change have eroded humanity's ability to suppress fires, particularly those that **ignite** under the most dangerous weather conditions."
-<!--SR:!2026-12-17,10,270-->
+<!--SR:!2027-01-24,38,290-->
 
 ---
 

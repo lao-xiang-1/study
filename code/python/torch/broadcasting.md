@@ -36,7 +36,7 @@ q * sin
 # RuntimeError: The size of tensor a (8) must match the size of tensor b (3)
 # at non-singleton dimension 2
 ```
-<!--SR:!2026-12-17,32,272-->
+<!--SR:!2027-03-13,86,272-->
 
 ---
 

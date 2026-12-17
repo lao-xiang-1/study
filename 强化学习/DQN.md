@@ -1,6 +1,10 @@
+---
+viewed: 2026-12-17
+---
+
 # 5.2 DQN 的结构与实现
 
-代码实现::[my_DQN.py](file:///D:/code_project/RL-experiment/labs/my_DQN.py)
+代码实现:[my_DQN.py](file:///D:/code_project/RL-experiment/labs/my_DQN.py)
 
 
 ## 本节导读

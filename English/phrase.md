@@ -259,7 +259,7 @@ a deep bench of::雄厚的……人才储备
 <!--SR:!2027-01-07,25,290-->
 
 by and large::总的来说；大体上
-<!--SR:!2026-12-17,11,270-->
+<!--SR:!2027-01-27,41,290-->
 isolation of the spirit::精神上的孤立
 <!--SR:!2026-12-22,16,290-->
 draw on
@@ -274,7 +274,7 @@ draw on
 verbatim audience research::逐字记录的受众调查
 <!--SR:!2026-12-21,15,290-->
 linear speech broadcasting::线性语音广播
-<!--SR:!2026-12-17,11,270-->
+<!--SR:!2027-01-26,40,290-->
 the gift of serendipity::意外之喜的馈赠
 <!--SR:!2026-12-21,16,290-->
 dull manual task::枯燥的体力活
@@ -284,7 +284,7 @@ shrink into niche interests::退缩到小众兴趣之中
 sympathetic beliefs::与自己观点相合的信条
 <!--SR:!2027-01-05,25,270-->
 a hundred years on::一百年之后
-<!--SR:!2026-12-17,11,270-->
+<!--SR:!2027-01-26,40,290-->
 the art of mere listening::单纯倾听的艺术
 <!--SR:!2026-12-22,16,290-->
 the audiobook boom::有声书热潮
