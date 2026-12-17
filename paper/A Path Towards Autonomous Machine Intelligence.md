@@ -70,7 +70,7 @@ Meta - Fundamental AI Research，yann@fb.com
 
 人类和非人动物在生命最初几天、几周和几个月里学习关于世界如何运作的基础知识。尽管这类知识被极快地大量习得，它却显得如此基础，以至于我们把它视作理所当然。在生命的最初几个月，我们学到世界是三维的；我们学到世界中每个光、声和触觉的来源都与我们有一定距离。视觉知觉中每一点都有距离这一事实，是解释我们的世界观如何从左眼到右眼、或在头部移动时发生变化的最好方式。视差运动使深度变得显而易见，进而使物体概念以及物体可以遮挡更远物体这一事实变得显而易见。一旦确立了物体的存在，物体就可以根据其外观或行为自动归入宽泛的类别。在物体概念之上，还有这样的知识：物体不会自发出现、消失、改变形状或瞬移；它们平滑地运动，并且在任一时刻只能处于一个位置。一旦习得这些概念，就很容易进一步学到：有些物体是静止的，有些具有可预测的轨迹（无生命物体），有些以某种程度上不可预测的方式运动（水、沙、风中的树叶等集体现象），还有些似乎遵循不同的规则（有生命物体）。在此基础上，可以浮现出诸如稳定性、重力、惯性等直觉物理概念。有生命物体对世界的影响（包括主体自身动作的影响）可用于推导因果关系，并在此基础上习得语言和社会知识。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//ecaa3e9f-884f-490d-88b4-849f4456cc4f/markdown_3/imgs/img_in_chart_box_227_165_1020_609.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A12Z%2F-1%2F%2F2a0373d00943a1176ee6dac1571ec729866be124efb88b5ac6bf8b4ce787cecc" alt="Image" width="64%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_227_165_1020_609.jpg" alt="Image" width="64%" /></div>
 
 <div style="text-align: center;">图 1：本图（由 Emmanuel Dupoux 提供）标示婴儿通常在什么年龄习得关于世界如何运作的各类概念。这与如下观点一致：像物体受重力和惯性支配这类抽象概念，是在物体永恒性、将物体归入宽泛类别等较不抽象的概念之上习得的。这类知识大多主要通过观察获得，极少需要直接干预，特别是在最初几周和几个月里。</div>
 
@@ -88,7 +88,7 @@ Meta - Fundamental AI Research，yann@fb.com
 
 它由若干模块组成，其功能如下所述。有些模块可以即时配置，即其确切功能由配置器模块决定。配置器的作用是执行控制：给定一个要执行的任务，它预先为手头的任务配置感知、世界模型、代价和行动者。配置器会调制它所馈入模块的参数。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//291200c1-9526-455d-aff8-48362b1c1bfd/markdown_1/imgs/img_in_image_box_264_150_916_762.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A16Z%2F-1%2F%2Fb5b8e799c09c45ec194741b950ca18817512e0b174120286652defe258790f1a" alt="Image" width="53%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_264_150_916_762.jpg" alt="Image" width="53%" /></div>
 
 <div style="text-align: center;">图 2：自主智能的系统架构。该模型中的所有模块均假定为“可微的”，即馈入另一个模块（通过连接它们的箭头）的模块，可以获取代价标量输出对其自身输出的梯度估计。</div>
 
@@ -137,7 +137,7 @@ Meta - Fundamental AI Research，yann@fb.com
 
 模式 1 的知觉-动作回合如图 3 所示。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//ba344d4b-3462-4376-8e0f-b28d8d8cf488/markdown_0/imgs/img_in_image_box_194_155_1016_481.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A16Z%2F-1%2F%2Fba4da2767133a6e5880cca34eaacd8c7c23dc9ac4d1e78e1269f4b407243c246" alt="Image" width="67%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_194_155_1016_481.jpg" alt="Image" width="67%" /></div>
 
 <div style="text-align: center;">图 3：模式 1 的知觉-动作回合。感知模块估计世界状态 $s[0] = \mathrm{Enc}(x)$。行动者通过策略模块直接计算动作或一小段动作序列：$a[0] = A(s[0])$。这一反应式过程不使用世界模型，也不使用代价模块。代价模块计算初始状态的能量 $f[0] = C(s[0])$，并将状态-能量对 $(s[0], f[0])$ 存入短期记忆。可选地，它还可以用世界模型预测下一状态 $s[1] = \mathrm{Pred}(s[0], a[0])$ 及相应的能量，使得当由所采取动作产生的下一观测可用时，世界模型可以进行调整。</div>
 
@@ -157,7 +157,7 @@ Meta - Fundamental AI Research，yann@fb.com
 
 模式 2 的典型知觉-动作回合如图 4 所示。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//ba344d4b-3462-4376-8e0f-b28d8d8cf488/markdown_2/imgs/img_in_image_box_186_150_1025_351.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A17Z%2F-1%2F%2F7691d728162cc50b062de3f4c34822c80f693f0ab20ff4906fc63018b5b40996" alt="Image" width="68%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_186_150_1025_351.jpg" alt="Image" width="68%" /></div>
 
 <div style="text-align: center;">图 4：模式 2 的知觉-动作回合。感知模块估计世界状态 $s[0]$。行动者提出动作序列 $a[0], a[1], \ldots, a[t], a[t+1], \ldots, a[T]$。世界模型用 $s[t+1] = \mathrm{Pred}(s[t], a[t])$ 递归预测世界状态序列的估计。代价 $C(s[t])$ 计算序列中每个预测状态的能量，总能量是它们之和。通过优化或搜索过程，行动者推断出使总能量最小的动作序列。然后它将序列中的第一个动作（或前几个动作）发送给效应器。这实际上是经典模型预测控制中滚动时域规划的一个实例。由于代价和模型都是可微的，可以使用基于梯度的方法搜索最优动作序列，就像经典最优控制中那样。由于总能量随时间可加，也可以使用动态规划，特别是当动作空间较小且已离散化时。由编码器计算或由预测器预测的状态对，以及来自内在代价和可训练评论器的对应能量，会被存储在短期记忆中，用于随后训练评论器。</div>
 
@@ -193,7 +193,7 @@ $$
 
 图 5 所述过程展示了如何训练策略模块 $A(s[t])$ 来近似由模式 2 推理得到的最优动作。系统先以模式 2 运行，产生最优动作序列 $(\tilde{a}[0], \ldots, \tilde{a}[t], \ldots, \tilde{a}[T])$。然后更新策略模块 $A(s[t])$ 的参数，以最小化其输出与该时刻最优动作之间的散度度量 $D(\tilde{a}[t], A(s[t]))$。一旦训练得当，策略模块可在模式 1 中直接产生动作 $\tilde{a}[0] = A(s[0])$。它还可以在模式 2 优化之前递归地计算初始动作序列提议：
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//ba344d4b-3462-4376-8e0f-b28d8d8cf488/markdown_3/imgs/img_in_image_box_186_150_1021_373.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A18Z%2F-1%2F%2Fd83a0d8cdd19ded0f56ddf7a8d1e25f3795ac902ecd6b87b284c338829c9ec3a" alt="Image" width="68%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_186_150_1021_373.jpg" alt="Image" width="68%" /></div>
 
 <div style="text-align: center;">图 5：从模式 2 推理结果训练反应式策略模块。使用模式 2 很繁重，因为它要动用智能体执行手头任务的所有资源，涉及反复运行世界模型多个时间步。本图描述如何训练策略模块 $A(s[t])$ 来近似模式 2 优化产生的动作。系统先以模式 2 运行并产生最优动作序列 $(\tilde{a}[0], \ldots, \tilde{a}[T])$。然后调整策略模块的参数，以最小化最优动作与策略模块输出之间的散度 $D(\tilde{a}[t], A(s[t]))$。由此得到一个执行摊销推断的策略模块，并产生良好动作序列的近似。该策略模块随后可用于在模式 1 中反应式地产生动作，或在模式 2 推断之前初始化动作序列，从而加速优化。</div>
 
@@ -215,7 +215,7 @@ AI 中许多经典的推理形式实际上都可以表述为优化问题（或�
 
 代价模块的总体架构如图 6 所示。它由不可变的内在代价模块 $IC_i(s)$ 和可训练的评论器（可训练代价）$TC_j(s)$ 组成。IC 和 TC 都由多个子模块组成，其输出能量线性组合：
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//6e568b5b-6529-4a20-8416-91fab0d6c4f0/markdown_0/imgs/img_in_image_box_232_288_996_542.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A15Z%2F-1%2F%2Ff7a701ca373d85b4018f89189bade8952e0dc2f639413971ce1597c7bf26d92b" alt="Image" width="62%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_232_288_996_542.jpg" alt="Image" width="62%" /></div>
 
 <div style="text-align: center;">图 6：代价模块的架构。代价模块包括不可变的内在代价模块 $IC_i(s)$（左）和可训练的评论器/可训练代价 $TC_j(s)$（右）。IC 和 TC 都由多个子模块组成，其输出能量线性组合。每个子模块赋予智能体一种特定的行为驱力。线性组合中的权重 $u_i$ 和 $v_j$ 由配置器模块决定，使智能体能够在不同时间聚焦于不同子目标。</div>
 
@@ -266,7 +266,7 @@ IC 可以看作扮演着类似哺乳动物大脑中杏仁核以及其他脊椎�
 
 评论器的主要作用是预测内在能量的未来值。为此它使用短期记忆模块。该模块是一个联想记忆，内在代价模块向其中存入三元组（时间、状态、内在能量）：$(\tau, s_{\tau}, IC(s_{\tau}))$。存储的状态及相应内在能量可能对应于感知到的状态，也可能对应于世界模型在模式 2 回合中想象出的状态。记忆可以根据时间 $\tau$ 检索状态 $s_{\tau}$，也可以根据时间 $\tau$ 或状态 $s_{\tau}$ 检索能量 $IC(s_{\tau})$。采用合适的记忆架构时，检索可能涉及键和检索值的插值。该过程如图 7 所示。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//6e568b5b-6529-4a20-8416-91fab0d6c4f0/markdown_2/imgs/img_in_image_box_222_165_1011_526.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A17Z%2F-1%2F%2F4eaba61efcb14914fbc7d5b25372e06f717ea777459b817e3985815ba5622463" alt="Image" width="64%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_222_165_1011_526.jpg" alt="Image" width="64%" /></div>
 
 <div style="text-align: center;">图 7：训练评论器。在规划回合中，内在代价模块将三元组（时间、状态、内在能量）$(\tau, s_{\tau}, IC(s_{\tau}))$ 存入联想短期记忆。在评论器训练回合中，评论器检索过去的状态向量 $s_{\tau}$，以及稍后时刻的内在能量 $IC(s_{\tau+\delta})$。在最简单的情形下，评论器调整参数以最小化目标 $IC(s_{\tau+\delta})$ 与预测能量 $C(s_{\tau})$ 之间的散度度量。在更复杂的方案中，它可能使用未来内在能量的组合作为目标。注意状态序列可能包含关于智能体计划或已经采取动作的信息。</div>
 
@@ -300,7 +300,7 @@ IC 可以看作扮演着类似哺乳动物大脑中杏仁核以及其他脊椎�
 
 一般性的表述可以用基于能量的模型（EBM, Energy-Based Model）框架给出。系统是一个标量值函数 $F(x, y)$，当 $x$ 和 $y$ 相容时产生低能量值，不相容时产生较高值。该概念如图 8 所示。数据点是黑点。能量函数在数据点附近产生低能量值，在远离高数据密度区域处产生较高能量，如能量景观的等高线所示。EBM 的隐函数表述使系统能够表示多模态依赖关系，即多个 $y$ 值与给定 $x$ 相容。与给定 $x$ 相容的 $y$ 集合可以是单个点、多个离散点、一个流形，或一组点和流形的集合。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//dd86e2c9-8c3f-4df9-ab89-5f6f7fc5d8e9/markdown_1/imgs/img_in_image_box_223_167_977_610.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A16Z%2F-1%2F%2F6c71e5c32c205f61abb0b85dca41c26c3de6e40f1235b982ada90704478e51db" alt="Image" width="61%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_223_167_977_610.jpg" alt="Image" width="61%" /></div>
 
 <div style="text-align: center;">图 8：自监督学习（SSL）与基于能量的模型（EBM）。SSL 是一种学习范式，训练学习系统“填空”，更准确地说，是捕捉输入中已观测部分与可能未观测部分之间的依赖关系。输入信号的一部分被观测到，记为 $x$（粉色）；另一部分可能被观测也可能未被观测，记为 $y$（蓝色）。在时间预测场景中，$x$ 表示过去和现在的观测，$y$ 表示未来观测。在一般模式补全场景中，输入的不同部分可能在不同时间被观测或未被观测。学习系统通过标量值能量函数 $F(x, y)$ 捕捉 $x$ 和 $y$ 之间的依赖关系：当 $x$ 和 $y$ 一致或相容时取低值，不一致或不相容时取较高值。在视频预测场景中，若视频片段 $y$ 是视频片段 $x$ 的合理延续，系统会给出低能量值。这种基于能量的模型（EBM）表述使系统能够表示多模态依赖关系：多个 $y$ 值（可能是无限集合）可以与给定 $x$ 相容。右图展示了一个能量景观，其中深色圆盘代表数据点，闭合曲线代表能量函数的等高线（水平集）。</div>
 
@@ -312,7 +312,7 @@ IC 可以看作扮演着类似哺乳动物大脑中杏仁核以及其他脊椎�
 
 抽象概念可以通过预测来学习，这一思想由来已久，几十年来许多作者在认知科学、神经科学和 AI 中以各种方式提出过。问题是，究竟如何精确地做到。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//dd86e2c9-8c3f-4df9-ab89-5f6f7fc5d8e9/markdown_2/imgs/img_in_image_box_226_162_1037_463.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A18Z%2F-1%2F%2F0ac9004bf70d7e20d0723b7ca9bc70360b8b6799afa9c814de6d75e7975bcb98" alt="Image" width="66%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_226_162_1037_463.jpg" alt="Image" width="66%" /></div>
 
 <div style="text-align: center;">图 9：潜在变量基于能量的模型（LVEBM, Latent-Variable Energy-Based Model）。为评估 $x$ 与 $y$ 之间的相容程度，EBM 可能需要潜在变量 $z$ 的帮助。潜在变量可以看作参数化 $x$ 与一组相容 $y$ 之间可能关系的集合。潜在变量表示关于 $y$ 而无法从 $x$ 中提取的信息。例如，若 $x$ 是物体的一个视角，$y$ 是同一物体的另一个视角，$z$ 可以参数化两个视角之间的摄像机位移。推断在于寻找使能量最小的潜在变量 $\tilde{z} = \operatorname{argmin}_{z \in \mathcal{Z}} E_w(x, y, z)$。所得能量 $F_w(x, y) = E_w(x, y, \tilde{z})$ 只依赖于 $x$ 和 $y$。在双视角示例中，推断找到能最好解释 $x$ 如何可变换为 $y$ 的摄像机运动。</div>
 
@@ -364,15 +364,15 @@ $$
 
 这些只是架构的几个例子。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//df62c211-1f9b-49ea-bbac-f61edf311843/markdown_0/imgs/img_in_image_box_178_183_373_479.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A16Z%2F-1%2F%2Fa7b57e394c484fa351dea7dd3e7aa9e83cbee648002d45adba60aeb703edbf48" alt="Image" width="15%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_178_183_373_479.jpg" alt="Image" width="15%" /></div>
 
 <div style="text-align: center;">a) 预测 / 回归　不会坍缩</div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//df62c211-1f9b-49ea-bbac-f61edf311843/markdown_0/imgs/img_in_image_box_386_160_663_481.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A16Z%2F-1%2F%2Fd7e8c3e7468bd3d1fd6034f11f394aa0111375cae4102c7de6c2470b1723ad1d" alt="Image" width="22%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_386_160_663_481.jpg" alt="Image" width="22%" /></div>
 
 <div style="text-align: center;">b) 生成式潜在变量架构　可能坍缩</div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//df62c211-1f9b-49ea-bbac-f61edf311843/markdown_0/imgs/img_in_image_box_666_191_1026_482.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A16Z%2F-1%2F%2F5cf651799ea311a0d6b06f826a68b16b97cf82ed870f3612558ad71c2a825ee9" alt="Image" width="29%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_666_191_1026_482.jpg" alt="Image" width="29%" /></div>
 
 <div style="text-align: center;">c) 自编码器　可能坍缩</div>
 
@@ -392,7 +392,7 @@ $$
 
 对比方法使用一种损失泛函，其最小化会压低训练样本 $(x, y)$ 的能量，同时抬升适当“幻觉”出的“对比”样本 $(x, \hat{y})$ 的能量。对比样本 $\hat{y}$ 的选取应确保 EBM 对高数据密度区域之外的点赋予更高能量。这转化为设计一个损失，它是 $F_w(x, y)$ 的增函数，是 $F_w(x, \hat{y})$ 的减函数，至少在 $F_w(x, \hat{y})$ 尚未比 $F_w(x, y)$ 高出足够多时如此。这样的对比损失函数有很多：有些接收单个三元组 $(x, y, \hat{y})$，有些需要一批正样本和对比的 $y$ 值。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//df62c211-1f9b-49ea-bbac-f61edf311843/markdown_1/imgs/img_in_image_box_252_189_932_649.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A18Z%2F-1%2F%2F3d01af3226efad3ba887f57dc33886a345a2c51b7ee38fb7be1010b1a0daee35" alt="Image" width="55%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_252_189_932_649.jpg" alt="Image" width="55%" /></div>
 
 <div style="text-align: center;">图 11：EBM 训练的对比方法与正则化方法。左图是能量景观的概念图。训练样本为蓝点。低能量区域以橙色显示（能量函数的一个水平集）。对比方法（右上）压低训练样本（蓝点）的能量，并抬升适当放置的对比样本（绿点）的能量；正则化方法（右下）压低训练样本的能量，并使用一个正则化项来最小化低能量区域的体积。这种正则化的效果是把高数据密度区域“收紧包裹”进低能量区域——在能量函数的灵活性允许的范围内。</div>
 
@@ -467,7 +467,7 @@ F_{w}(x,y)=\min_{z\in\mathcal{Z}}E_{w}(x,y,z)=D(s_{y},\operatorname{Pred}(s_{x},
 \tag{12}
 $$
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//5b2d9ba8-ddba-4157-9da3-9109b20b087f/markdown_0/imgs/img_in_image_box_336_148_877_543.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A16Z%2F-1%2F%2Fe19fe347938faa7c22fd8ff8a0ab95e32dc4846d1f1622c36641861da381e028" alt="Image" width="44%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_336_148_877_543.jpg" alt="Image" width="44%" /></div>
 
 <div style="text-align: center;">图 12：联合嵌入预测架构（JEPA）包含两条编码分支。第一条分支计算 $s_x$，即 $x$ 的表征；第二条分支计算 $s_y$，即 $y$ 的表征。编码器不必相同。预测器模块从 $s_x$ 预测 $s_y$，可能有潜在变量 $z$ 的帮助。能量是预测误差。JEPA 的简单变体可能不使用预测器，强制两个表征相等；或者使用无潜在变量的固定预测器；或者使用诸如离散变量之类的简单潜在变量。</div>
 
@@ -496,7 +496,7 @@ JEPA 特别有趣之处在于，我们可以设计非对比方法来训练它们
 
 准则 4 通过迫使模型在尽可能少借助潜在变量的情况下预测 $s_y$，防止系统陷入另一种信息坍缩。这种坍缩可以用以下思想实验理解。设想 $z$ 与 $s_y$ 维度相同。假设预测器是一个参数化函数（例如神经网络），它可以忽略 $s_x$，简单地在其输出上复制 $z$：$\tilde{s}_y = z$。对于任意 $s_y$，都可以设置 $\hat{z} = s_y$，使能量 $D(s_y, \tilde{s}_y)$ 为零。这对应于完全平坦且坍缩的能量曲面。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//5b2d9ba8-ddba-4157-9da3-9109b20b087f/markdown_1/imgs/img_in_image_box_263_158_943_549.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A17Z%2F-1%2F%2F856270e3cbc4fd6a73f78fd551117a55c1e0a98cc00835e37730d85d9d1f3e73" alt="Image" width="55%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_263_158_943_549.jpg" alt="Image" width="55%" /></div>
 
 <div style="text-align: center;">图 13：JEPA 的非对比训练。</div>
 
@@ -530,7 +530,7 @@ $$
 
 JEPA 在表征空间中进行预测的能力，使其明显优于直接产生 $y$ 预测的生成式模型。在视频预测场景中，预测每个未来帧的每个像素值基本上是不可能的。地毯纹理的细节、风中树叶的摆动、池塘上的涟漪，都无法准确预测，至少无法在长时间段内且不消耗巨大资源的情况下准确预测。JEPA 的显著优势在于它可以选择忽略输入中不易预测的细节。不过，准则 1 和 2 将确保被忽略细节的信息含量保持在最低限度。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//5b2d9ba8-ddba-4157-9da3-9109b20b087f/markdown_3/imgs/img_in_image_box_277_208_943_625.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A19Z%2F-1%2F%2F324fc565331bede08177361f066446d4e190a7d9b6a3a8119684d269c18c1c14" alt="Image" width="54%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_277_208_943_625.jpg" alt="Image" width="54%" /></div>
 
 <div style="text-align: center;">图 14：用 VICReg 训练 JEPA。</div>
 
@@ -574,7 +574,7 @@ VICReg 用于学习不变表征的一个简单实例是：令 $x$ 和 $y$ 为同
 
 以非对比方式训练的 JEPA 模型，可能构成我们学习能够习得相关抽象的世界模型的最佳工具。当用 VICReg 和类似准则训练时，JEPA 可以选择训练其编码器来消除输入中不相关的细节，从而使表征更可预测。换句话说，JEPA 将学习使世界可预测的抽象表征。不可预测的细节将被编码器的不变性消除，或被推入预测器的潜在变量。由此被忽略的信息量将由训练准则和潜在变量正则化项最小化。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//46fe8388-01a0-4c1b-be1e-53b72fd7a52c/markdown_1/imgs/img_in_image_box_204_164_1009_710.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A16Z%2F-1%2F%2F32b1f2fa64e8875251726fd47c1b2f1caa75f3c51580db28bdcf039ec3b1a683" alt="Image" width="65%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_204_164_1009_710.jpg" alt="Image" width="65%" /></div>
 
 <div style="text-align: center;">图 15：分层 JEPA（H-JEPA）。JEPA 能够学习可进行准确预测的抽象表征，这使其可以分层堆叠。图中 JEPA-1 提取低层表征并执行短期预测。JEPA-2 以 JEPA-1 提取的表征为输入，提取高层表征，用于执行更长期的预测。更抽象的表征会忽略长期难以预测的输入细节，使其能够以更粗粒度的世界状态描述执行更长期的预测。</div>
 
@@ -596,7 +596,7 @@ JEPA 学习抽象的能力提示我们可以扩展架构，以处理多个时间
 
 图 16 展示了一种用于模式 2 分层规划的可能架构，它可以利用多尺度世界模型的分层性质。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//46fe8388-01a0-4c1b-be1e-53b72fd7a52c/markdown_3/imgs/img_in_image_box_205_158_960_507.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A18Z%2F-1%2F%2F30802989ae986757449b847cf616be8d6f0c6539d696dbe90e6c96c38c5e6004" alt="Image" width="61%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_205_158_960_507.jpg" alt="Image" width="61%" /></div>
 
 <div style="text-align: center;">图 16：用于模式 2 分层规划的分层 JEPA。复杂任务由从高层世界状态表征计算的高层代价 $C(s_2[4])$ 定义。推断出一个高层抽象动作序列 $(a_2[2], a_2[4])$ 使 $C(s_2[4])$ 最小。推断出的抽象动作被馈送到低层代价模块 $C(s[2])$、$C(s[4])$，它们为低层定义子目标。然后低层推断出一个使子目标代价最小的动作序列。尽管这里只展示了两层层级，但这一概念可以很容易地扩展到多个层次。</div>
 
@@ -635,7 +635,7 @@ $$
 
 图 17 表示存在不确定性时的一次分层规划回合。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//f6baeeb6-0dce-48e7-a5a6-8a013e09cd1e/markdown_0/imgs/img_in_image_box_201_168_959_610.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A16Z%2F-1%2F%2Fd334d5af8141cab9b038f11ea5b6500d1e2a8d4a0afb96a458000175ae2f77c2" alt="Image" width="61%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_201_168_959_610.jpg" alt="Image" width="61%" /></div>
 
 <div style="text-align: center;">图 17：不确定环境中用于模式 2 分层规划的分层 JEPA。现实环境并非完全可预测，即使使用高度抽象的表征也是如此。对预测的不确定性可由带潜在变量的预测器处理。潜在变量（红圈）包含无法从先前观测推导出的预测信息。必须对潜在变量正则化，以防止能量坍缩并迫使系统尽可能不借助潜在变量进行预测。规划时，潜在变量从通过对正则化项应用吉布斯分布得到的分布中采样。每个样本导致不同的预测。为产生一致的潜在序列，正则化项的参数可以是先前状态和检索到的记忆的函数。</div>
 
@@ -1165,7 +1165,7 @@ Zbontar, J., Jing, L., Misra, I., LeCun, Y., and Deny, S. (2021). Barlow twins: 
 
 本文架构图使用图 18 所示的符号。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//cb53758d-5dde-4063-ab1d-e959da97e704/markdown_0/imgs/img_in_image_box_191_157_988_345.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A23Z%2F-1%2F%2F92d4ed8e0447fcecb69ab131dec539840342e367769b4f644cf307e34b22b9ed" alt="Image" width="65%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_191_157_988_345.jpg" alt="Image" width="65%" /></div>
 
 <div style="text-align: center;">图 18：架构图所用符号。</div>
 
@@ -1212,13 +1212,13 @@ $$
 
 潜在变量模型中的推断在于执行优化 $\hat{z} = \operatorname{argmin}_{z \in \mathcal{Z}} E_w(x, y, z)$。当 $z$ 是连续变量时，最好通过基于梯度的优化执行，涉及在多次迭代中将梯度反向传播通过模型直至 $z$。在生成式架构中，这可能很昂贵，因为需要反向传播通过解码器和预测器。降低推断成本的一种方法是使用摊销推断（amortized inference）。其思想是训练一个神经网络来预测推断优化问题的近似解。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//cb53758d-5dde-4063-ab1d-e959da97e704/markdown_2/imgs/img_in_image_box_283_164_929_826.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A25Z%2F-1%2F%2Fdeb1905c8b2d2693dd7ff86eb20908dcbf9204a420ca89acde5dfe0ed0a625b0" alt="Image" width="52%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_283_164_929_826.jpg" alt="Image" width="52%" /></div>
 
 <div style="text-align: center;">图 19：用 EBM 进行摊销推断。编码器被训练产生 $\tilde{z} = \operatorname{Enc}(s_x, y)$，以近似使能量最小的潜在变量值 $\hat{z} = \operatorname{argmin}_{z \in \mathcal{Z}} E_w(x, y, z)$。正则化项 $R(z)$ 起着限制 $z$ 关于 $y$ 所包含信息的关键作用。这一点在这里尤其重要，因为系统可以访问 $y$，可能通过编码器携带关于 $y$ 的完整信息而“作弊”。</div>
 
 该架构如图 20 所示。编码器 $\tilde{z} = \operatorname{Enc}(s_x, y)$ 被训练来最小化编码器输出与最优潜在变量 $\hat{z} = \operatorname{argmin}_{z \in \mathcal{Z}} E_w(x, y, z)$ 之间的散度度量 $H(\tilde{z}, \hat{z})$。一旦训练完成，预测值 $\tilde{z}$ 可以用作 $\hat{z}$ 的估计，或作为推断优化的初始值。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-18-online//cb53758d-5dde-4063-ab1d-e959da97e704/markdown_3/imgs/img_in_image_box_333_169_813_705.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-12-16T03%3A29%3A26Z%2F-1%2F%2F7274c82e79e2ff142f78e2473d0156d7d14388d8cb584b20d857e1a7b4742100" alt="Image" width="39%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_333_169_813_705.jpg" alt="Image" width="39%" /></div>
 
 <div style="text-align: center;">图 20：在正则化生成式潜在变量 EBM 架构下进行摊销推断。编码器被训练产生 $\tilde{z} = \mathrm{Enc}(s_x, y)$，以近似使能量最小的值 $\hat{z}$。正则化项 $R(z)$ 起着限制 $z$ 关于 $y$ 所包含信息的关键作用。这一点在这里尤其重要，因为系统可以访问 $y$，可能通过编码器携带关于 $y$ 的完整信息而“作弊”。</div>
 

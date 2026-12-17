@@ -32,7 +32,7 @@ $$  h_{i}^{(k)}=f\left(W_{i}^{(k)}h_{i-1}^{(k)}+\sum_{j<k}U_{i}^{(k:j)}h_{i-1}^{
 
 其中  $W_i^{(k)} \in \mathbb{R}^{n_i \times n_{i-1}}$ 是第  $k$ 列第  $i$ 层的权重矩阵， $U_i^{(k:j)} \in \mathbb{R}^{n_i \times n_j}$ 是从第  $j$ 列第  $i-1$ 层到第  $k$ 列第  $i$ 层的横向连接， $h_0$ 是网络输入。 $f$ 是逐元素非线性函数：对所有中间层我们使用  $f(x) = \max(0, x)$。一个  $K = 3$ 的渐进式网络如图 1 所示。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//60f2b042-f272-4147-a828-91c20df19c42/markdown_1/imgs/img_in_image_box_509_865_715_1064.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A26Z%2F-1%2F%2Fc0b5eb2f4632684845456c404704c5b3651e2b8ae272489a6ba8319f51229649" alt="Image" width="16%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_509_865_715_1064.jpg" alt="Image" width="16%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 1：一个三列渐进式网络的图示。左侧的前两列（虚线箭头）分别在任务 1 和任务 2 上训练。标有 a 的灰色框表示适配器层（adapter layers，见正文）。为最终任务添加第三列，它可以访问所有先前学习到的特征。</div> </div>
@@ -78,22 +78,22 @@ $$  h_{i}^{(k)}=\sigma\left(W_{i}^{(k)}h_{i-1}^{(k)}+U_{i}^{(k:j)}\sigma(V_{i}^{
 
 ### 5.1 实验设置
 
-我们依赖 [13] 中引入的异步优势演员—评论家（Async Advantage Actor-Critic, A3C）框架。与 DQN [12] 相比，该模型同时学习一个策略和一个用于预测期望未来回报的价值函数。A3C 在 CPU 上使用多线程训练，并已被证明在 GPU 上比 DQN 收敛更快。这使其更适合本工作所需的大量顺序实验。<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_253_164_428_313.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A24Z%2F-1%2F%2F756a7a27539f989094cb5b76952528e1ee4bf00f8fd1f59d95eb0d5ca5c75369" alt="Image" width="14%" /></div>
+我们依赖 [13] 中引入的异步优势演员—评论家（Async Advantage Actor-Critic, A3C）框架。与 DQN [12] 相比，该模型同时学习一个策略和一个用于预测期望未来回报的价值函数。A3C 在 CPU 上使用多线程训练，并已被证明在 GPU 上比 DQN 收敛更快。这使其更适合本工作所需的大量顺序实验。<div style="text-align: center;"><img src="assets/img_in_image_box_253_164_428_313.jpg" alt="Image" width="14%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">(a) Pong 变体</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_455_162_579_314.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A25Z%2F-1%2F%2F1936630c76c041d538bdbd561d0aa4e356859a0a56d0a53ec3968733a85f28d0" alt="Image" width="10%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_455_162_579_314.jpg" alt="Image" width="10%" /></div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_598_162_721_313.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A25Z%2F-1%2F%2Ff08da7c739162f33b0b23b030155ff145095532474c8abba06f3072fb9354bf3" alt="Image" width="10%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_598_162_721_313.jpg" alt="Image" width="10%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">(b) 迷宫游戏</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_748_161_968_316.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A25Z%2F-1%2F%2F9011cb7d3da69c34c2a3b6d0e2a7627057d367c7fd187adf1ae564d4fcdc4e18" alt="Image" width="17%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_748_161_968_316.jpg" alt="Image" width="17%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">(c) Atari 游戏</div> </div>
@@ -104,25 +104,25 @@ $$  h_{i}^{(k)}=\sigma\left(W_{i}^{(k)}h_{i-1}^{(k)}+U_{i}^{(k:j)}\sigma(V_{i}^{
 
 我们通过平均 25 项任务中排名前 3 的结果来报告性能，每项任务具有不同的随机种子和超参数随机采样。性能通过测量学习曲线下的面积（训练期间每回合的平均得分）来评估，而非最终得分。迁移分数则定义为某架构相对于仅在目标任务上训练的单一列基线（基线 1）的相对性能。我们给出选定源—目标游戏的迁移分数曲线，并用迁移矩阵总结所有这样的配对。我们考虑的模型与基线如图 3 所示。实验设置的细节见附录第 3 节。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_281_652_324_769.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A25Z%2F-1%2F%2F499ddbd25815fb53a82294f1a3b353b5cd7cbeb80d872b1d6b28c456806e116a" alt="Image" width="3%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_281_652_324_769.jpg" alt="Image" width="3%" /></div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_372_652_417_765.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A25Z%2F-1%2F%2F8d3757610006cc175fb55a3ba27b6f1e400cd8134a5803f41f25896c10968cea" alt="Image" width="3%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_372_652_417_765.jpg" alt="Image" width="3%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">1) 基线 1 (2) 基线 2 (3) 基线 3</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_462_652_510_764.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A25Z%2F-1%2F%2Fb849d835baab6dee6e773d544449e53b40bc279c84881caae637379c0070940c" alt="Image" width="3%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_462_652_510_764.jpg" alt="Image" width="3%" /></div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_546_651_615_755.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A25Z%2F-1%2F%2F9ad9afa0afbd963f40ff17f1d90651f4b4325d35635585cea6a9e34b92b71a0a" alt="Image" width="5%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_546_651_615_755.jpg" alt="Image" width="5%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">输入</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_657_651_728_767.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A25Z%2F-1%2F%2Fa194860eca1f2082a5fd9a2e09ad5db2f143a0278a3fca5ed9bdf0caf4ff99e2" alt="Image" width="5%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_657_651_728_767.jpg" alt="Image" width="5%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">(4) 基线 4 (5)</div> </div>
@@ -131,13 +131,13 @@ $$  h_{i}^{(k)}=\sigma\left(W_{i}^{(k)}h_{i-1}^{(k)}+U_{i}^{(k:j)}\sigma(V_{i}^{
 <div style="text-align: center;"><div style="text-align: center;">(5) 两列渐进式网络</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_761_651_862_770.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A25Z%2F-1%2F%2F0610b43beb4d2e3047fc693fcab3ae63524479184a8bf916defc158dc0f700cd" alt="Image" width="8%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_761_651_862_770.jpg" alt="Image" width="8%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">(6) 三列渐进式网络</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_877_654_946_801.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A25Z%2F-1%2F%2Fdddc07ce18fa8af6b464abe002d2bc014cd0584039d656558c97dc3edd3c215f" alt="Image" width="5%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_877_654_946_801.jpg" alt="Image" width="5%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 3：不同基线与架构的图示。基线 1 是在目标任务上训练的单一列；基线 2 是单一列，先在源任务上预训练，再在目标任务上微调（仅输出层）；基线 3 与基线 2 相同，但整个模型都被微调；基线 4 是一个两列渐进式架构，先前的一列或多列随机初始化并冻结。</div> </div>
@@ -150,13 +150,13 @@ $$  h_{i}^{(k)}=\sigma\left(W_{i}^{(k)}h_{i-1}^{(k)}+U_{i}^{(k:j)}\sigma(V_{i}^{
 <div style="text-align: center;"><div style="text-align: center;">(a)</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_image_box_225_1189_462_1367.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A26Z%2F-1%2F%2Fcb42c7926420a4734a30354155c6ac3e74919091e3e497462d27d414d18ac4d7" alt="Image" width="19%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_225_1189_462_1367.jpg" alt="Image" width="19%" /></div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_chart_box_561_1194_810_1366.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A26Z%2F-1%2F%2Fda974477f948904fd1f71f0749bbd2eb9789ac932494668d39da93f5fda8666c" alt="Image" width="20%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_561_1194_810_1366.jpg" alt="Image" width="20%" /></div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_0/imgs/img_in_chart_box_821_1198_1008_1366.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A26Z%2F-1%2F%2F3f854d14afc21ac5f48f026bf4612524457948b7f7be7115ad7d9343c7a617b6" alt="Image" width="15%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_821_1198_1008_1366.jpg" alt="Image" width="15%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 4：(a) 迁移矩阵。颜色表示迁移分数（截断于 2）。对于渐进式网络，第一列在 Pong、Noisy 或 H-flip 上训练（表格行）；第二列在其他每个 Pong 变体上训练（表格列）。(b) 示例学习曲线。</div> </div>
@@ -164,16 +164,16 @@ $$  h_{i}^{(k)}=\sigma\left(W_{i}^{(k)}h_{i-1}^{(k)}+U_{i}^{(k:j)}\sigma(V_{i}^{
 
 #### 详细分析
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_1/imgs/img_in_image_box_228_453_645_648.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A27Z%2F-1%2F%2Fba75acda021d9c71f3a53cc3b58bf9c019f54d3f5e63080f2d7d984ae6c64c06" alt="Image" width="34%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_228_453_645_648.jpg" alt="Image" width="34%" /></div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_1/imgs/img_in_chart_box_664_456_825_641.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A27Z%2F-1%2F%2F5fb2bd130246a8c1bededa02e0f141ea1a67e0ee15861c11a3aaa22e5ebec12d" alt="Image" width="13%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_664_456_825_641.jpg" alt="Image" width="13%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">(c)</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_1/imgs/img_in_image_box_843_460_993_636.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A28Z%2F-1%2F%2F8f38f6c5b020a8ae25759ae9f2a651539748d0b7aa61fd6052159795422b1d10" alt="Image" width="12%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_843_460_993_636.jpg" alt="Image" width="12%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 5：(a) Pong 变体上两列网络的迁移分析。网络输出对每层内各列的相对敏感度（即 AFS）由阴影深浅表示。(b) 单列 Pong 网络 conv. 1 的 8 个特征图的 AFS 值。网络实际上只使用了一个特征图；两列版本也使用同一特征图。下方：空间滤波器分量（红 = 正，蓝 = 负）。(c) 四个游戏的示例状态下 (b) 中滤波器的激活图。</div> </div>
@@ -187,10 +187,10 @@ $$  h_{i}^{(k)}=\sigma\left(W_{i}^{(k)}h_{i-1}^{(k)}+U_{i}^{(k:j)}\sigma(V_{i}^{
 
 接下来我们研究随机选择的 Atari 游戏 [3] 之间的特征迁移。这是一个有趣的问题，因为 Atari 游戏的视觉彼此差异很大，控制方式和所需策略也各不相同。尽管像 Pong 和 Breakout 这样的游戏在概念上相似（都是用一个球拍击球），但 Pong 是垂直对齐的，而 Breakout 是水平的：这可能是一个难以克服的特征层面差异。其他 Atari 游戏对则即使从概念层面看也没有可辨别的重叠。
 
-为此，我们首先在三个源游戏（Pong、River Raid 和 Seaquest）$^{3}$ 上训练单一列，并评估学习到的特征是否能迁移到一组不同的随机选择目标游戏（Alien、Asterix、Boxing、Centipede、Gopher、Hero、James Bond、Krull、Robotank、Road Runner、Star Gunner 和 Wizard of Wor）。我们评估具有 2、3 和 4 列的渐进式网络，<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_2/imgs/img_in_chart_box_231_144_587_398.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A29Z%2F-1%2F%2F0e893fb00de003e12c5357b74d743f7273ebd05bd075e4d12d43a30191259947" alt="Image" width="29%" /></div>
+为此，我们首先在三个源游戏（Pong、River Raid 和 Seaquest）$^{3}$ 上训练单一列，并评估学习到的特征是否能迁移到一组不同的随机选择目标游戏（Alien、Asterix、Boxing、Centipede、Gopher、Hero、James Bond、Krull、Robotank、Road Runner、Star Gunner 和 Wizard of Wor）。我们评估具有 2、3 和 4 列的渐进式网络，<div style="text-align: center;"><img src="assets/img_in_chart_box_231_144_587_398.jpg" alt="Image" width="29%" /></div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_2/imgs/img_in_chart_box_612_142_991_412.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A29Z%2F-1%2F%2Fb9cfc063f6da177e725608ee09c8a83987db7b29dde101d093219f0428afa4db" alt="Image" width="30%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_612_142_991_412.jpg" alt="Image" width="30%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 6：Atari 目标游戏的迁移分数与示例学习曲线，与图 4 类似。</div> </div>
@@ -213,10 +213,10 @@ $$  h_{i}^{(k)}=\sigma\left(W_{i}^{(k)}h_{i-1}^{(k)}+U_{i}^{(k:j)}\sigma(V_{i}^{
 
 图 6 表明渐进式网络既可能产生正迁移也可能产生负迁移。为区分这些情况，我们考虑三列情况的平均费舍尔敏感度（例如见图 7a）。在这些例子与其他例子中浮现出一个清晰的模式：最严重的负迁移与对先前各列卷积层的完全依赖相吻合，且新列没有学习到任何新的视觉特征。相比之下，最正面的迁移发生在前两列的特征被新特征增强之时。所有三列网络的统计数据（图 7b）表明，Atari 中的正迁移发生在对源任务特征的严重依赖与对目标任务所有新特征的严重依赖之间的一个“最佳点”。
 
-乍看之下，这一结果似乎不合直觉：如果渐进式网络从源任务中找到了有价值的特征集，我们难道不应预期高度的迁移吗？我们提出两个假设。首先，这可能只是反映了优化上的困难，即源特征提供了快速收敛到一个差的局部极小值。这是迁移学习中一个已知的挑战 [20]：所学源任务赋予一种归纳偏置（inductive bias），在不同情况下既可能有所帮助也可能有所妨碍。其次，这可能反映了<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_3/imgs/img_in_chart_box_233_140_784_343.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A30Z%2F-1%2F%2F5ca577584d9ec8d49089fc0476521bad0222714d9fd9410f630a6186d407f7b6" alt="Image" width="45%" /></div>
+乍看之下，这一结果似乎不合直觉：如果渐进式网络从源任务中找到了有价值的特征集，我们难道不应预期高度的迁移吗？我们提出两个假设。首先，这可能只是反映了优化上的困难，即源特征提供了快速收敛到一个差的局部极小值。这是迁移学习中一个已知的挑战 [20]：所学源任务赋予一种归纳偏置（inductive bias），在不同情况下既可能有所帮助也可能有所妨碍。其次，这可能反映了<div style="text-align: center;"><img src="assets/img_in_chart_box_233_140_784_343.jpg" alt="Image" width="45%" /></div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_3/imgs/img_in_chart_box_829_152_990_337.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A30Z%2F-1%2F%2F16e76c6c867bca5d6703cbee01cfe09bcb29b7247debe2fe67ab0d7560180a80" alt="Image" width="13%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_829_152_990_337.jpg" alt="Image" width="13%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 7：(a) 在 12 个目标 Atari 游戏中迁移分数最低（左）与最高（右）的三列网络的 AFS 分数。(b) 跨越 72 个三列网络的迁移统计，作为新列三个卷积层平均 AFS 的函数（即学习到多少新视觉）。</div> </div>
@@ -228,10 +228,10 @@ $$  h_{i}^{(k)}=\sigma\left(W_{i}^{(k)}h_{i-1}^{(k)}+U_{i}^{(k:j)}\sigma(V_{i}^{
 
 渐进式网络的最后一个实验场景是 Labyrinth，一个 3D 迷宫环境，其中输入是渲染图像，仅提供部分可观测性，智能体输出离散动作，包括向上、下、左或右看，以及向前、后、左或右移动。任务和关卡地图都多样，涉及通过“吃”好物品（苹果、草莓）获得正分，以及通过吃坏物品（蘑菇、柠檬）获得负分。细节可在附录中找到。虽然不同任务之间存在概念和视觉上的重叠，但任务呈现了一组具有挑战性的多样游戏元素（图 2）。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_3/imgs/img_in_chart_box_214_738_390_913.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A30Z%2F-1%2F%2F8e3033a5bcf31114783993141d017e9d2449349d005cce35793980b1d29334ce" alt="Image" width="14%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_214_738_390_913.jpg" alt="Image" width="14%" /></div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//e111d139-083e-4d87-8479-7e4e9f1d02f0/markdown_3/imgs/img_in_chart_box_495_735_1014_916.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A40%3A30Z%2F-1%2F%2F06771bb7cd564a450071811804f2d498a88b08402c7918b9c90f65f0e06032d0" alt="Image" width="42%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_495_735_1014_916.jpg" alt="Image" width="42%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 8：Labyrinth 任务的迁移分数与示例学习曲线。颜色表示迁移（截断于 2）。学习曲线展示了两列渐进式性能对比基线 1 和 3 的两个例子。</div> </div>

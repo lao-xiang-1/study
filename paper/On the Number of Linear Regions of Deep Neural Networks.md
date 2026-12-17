@@ -15,7 +15,7 @@ viewed: 2026-11-20
 具有若干隐藏层的人工神经网络（称为深度神经网络）由于在多种机器学习任务上取得了空前的成功而变得流行（参见，例如 Krizhevsky et al. 2012、Ciresan et al. 2012、Goodfellow et al. 2013、Hinton et al. 2012）。鉴于这些经验证据，深度神经网络正越来越受到青睐，超过浅层网络（即只有单层隐藏单元的网络），并且通常以超过五层的深度实现。然而，目前只有数量有限的文献从理论角度研究深度网络。最近，Delalleau 和 Bengio（2011）表明，为了计算某些多项式族，浅层网络所需的求和-乘积（sum-product）隐藏单元 $^{1}$ 比深层求和-乘积网络多出指数级。我们感兴趣的是将这类分析推广到更常用的神经网络上。
 
 有大量文献讨论人工神经网络的逼近、估计与复杂度（参见，例如 Anthony 和 Bartlett 1999）。一个著名的结果是：具有单个巨大隐藏层的前馈神经网络是 Borel 可测函数的通用逼近器（参见 Hornik et al. 1989、Cybenko 1989）。其他工作研究了深度信念网络对概率分布的通用逼近（Le Roux 和 Bengio 2010、Montúfar 和 Ay 2011），以及它们的逼近性质（Montúfar 2014、Krause et al. 2013）。
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//87d6c133-c161-42da-b599-f2de86a6cb87/markdown_1/imgs/img_in_image_box_239_159_975_334.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A15Z%2F-1%2F%2Fd011004686efe7ff82fa26a491c41ae800607edb8922ce10fc56fc0bf62a8325" alt="Image" width="60%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_239_159_975_334.jpg" alt="Image" width="60%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 1：使用一个具有 20 个隐藏单元的浅层模型（实线）和一个具有两层、每层 10 个单元的深度模型（虚线）进行二分类。右图是左图的局部放大。实心标记表示浅层模型所犯的错误。</div> </div>
@@ -103,17 +103,17 @@ $$  \mathcal{N}_{R}^{l}=\sum_{R^{\prime}\in P_{R}^{l}}\mathcal{N}_{R^{\prime}}^{
 
 这里，构造具有许多线性区域的函数的思路是：用前 $L-1$ 个隐藏层来识别许多输入空间邻域，将它们全部映射到第 $(L-1)$ 个隐藏层的激活邻域 $P^{L}$，而 $P^{L}$ 中的每一个都属于最后隐藏层的一个不同线性区域。
 
-我们将在第 3 节和第 4 节中给出整流器网络与 maxout 网络的详细分析。<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//be27ce54-3e70-449f-9166-53682c506b0b/markdown_0/imgs/img_in_image_box_277_161_589_294.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A21Z%2F-1%2F%2F002be241ec571219521167db23cd56fa46b5e34df488fdf1a50cc2b179d9c315" alt="Image" width="25%" /></div>
+我们将在第 3 节和第 4 节中给出整流器网络与 maxout 网络的详细分析。<div style="text-align: center;"><img src="assets/img_in_image_box_277_161_589_294.jpg" alt="Image" width="25%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">(a)</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//be27ce54-3e70-449f-9166-53682c506b0b/markdown_0/imgs/img_in_image_box_278_340_587_505.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A21Z%2F-1%2F%2Fb3f6aede94796ab73a6a39ef3766e251bd04d022e80981e5093d864c2a685dfe" alt="Image" width="25%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_278_340_587_505.jpg" alt="Image" width="25%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(b)</div> </div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//be27ce54-3e70-449f-9166-53682c506b0b/markdown_0/imgs/img_in_image_box_675_169_970_498.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A21Z%2F-1%2F%2Ff1e813e32bc7c176b02d3c9ebafd42ee1bfe4af9decda82e66dfea6af97e2b3d" alt="Image" width="24%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_675_169_970_498.jpg" alt="Image" width="24%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(c)</div> </div>
 
@@ -121,7 +121,7 @@ $$  \mathcal{N}_{R}^{l}=\sum_{R^{\prime}\in P_{R}^{l}}\mathcal{N}_{R^{\prime}}^{
 <div style="text-align: center;"><div style="text-align: center;">图 2：(a) 二维欧氏空间沿两个坐标轴的空间折叠。(b) 顶层划分（右侧）如何被复制回原始输入空间（左侧）的图示。(c) 深度模型各层之间区域的识别。</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//be27ce54-3e70-449f-9166-53682c506b0b/markdown_0/imgs/img_in_image_box_371_622_852_755.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A21Z%2F-1%2F%2F47395a6da78d58cafdf05f6a4e91a9fd9bb16eb198c1540f3dc68a7ebd1079d4" alt="Image" width="39%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_371_622_852_755.jpg" alt="Image" width="39%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 3：二维空间以非平凡方式进行的空间折叠。注意这种折叠如何可能识别出它需要学习的边界中的对称性。</div> </div>
@@ -159,7 +159,7 @@ $$  \mathcal{N}_{R}^{l}=\sum_{R^{\prime}\in P_{R}^{l}}\mathcal{N}_{R^{\prime}}^{
 
 ### 3.1 构造的说明
 
-考虑一层具有 $n$ 个整流器、$n_0$ 个输入变量的情形，其中 $n \geq n_0$。我们把整流器单元的集合划分为 $n_0$ 个（互不重叠的）子集，每个子集的基数为 $p = \lfloor \sqrt[n]{n_0} \rfloor$，并忽略其余<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//be27ce54-3e70-449f-9166-53682c506b0b/markdown_2/imgs/img_in_image_box_453_159_773_339.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A24Z%2F-1%2F%2F4c76a9b92c08856cdb4ec823a39b8d1987d0cffc380b56c4294756ead4e7f317" alt="Image" width="26%" /></div>
+考虑一层具有 $n$ 个整流器、$n_0$ 个输入变量的情形，其中 $n \geq n_0$。我们把整流器单元的集合划分为 $n_0$ 个（互不重叠的）子集，每个子集的基数为 $p = \lfloor \sqrt[n]{n_0} \rfloor$，并忽略其余<div style="text-align: center;"><img src="assets/img_in_image_box_453_159_773_339.jpg" alt="Image" width="26%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 4：由整流器之和将实直线折叠为等长线段。</div> </div>
@@ -295,7 +295,7 @@ $$  \mathcal{N}_{(0,1)^{n_{0}}}^{L-1}=\prod_{l=1}^{L-1}\prod_{i=1}^{n_{0}}p_{l,i
 
 其中 $p_{l,i}$ 是第 $l$ 层中第 i 组单元的单元数。
 
-最后隐藏层的输入和偏置可以这样选择，使得函数 $h_L$ 用 $n_L$ 个处于一般位置的超平面把其（有效）输入邻域 $(0,1)^{n_0}$ 划分，即划分为 $\sum_{j=0}^{n_0} \binom{n_L}{j}$ 个区域（参见第 2.2 节）。<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//f02051a8-6244-428f-9b9d-eed1b5785b88/markdown_3/imgs/img_in_image_box_215_163_1001_490.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A33Z%2F-1%2F%2F929b201ab5ddd979d3a8eb0f13c6bc0302d7d36ad702055165defd0df170224d" alt="Image" width="64%" /></div>
+最后隐藏层的输入和偏置可以这样选择，使得函数 $h_L$ 用 $n_L$ 个处于一般位置的超平面把其（有效）输入邻域 $(0,1)^{n_0}$ 划分，即划分为 $\sum_{j=0}^{n_0} \binom{n_L}{j}$ 个区域（参见第 2.2 节）。<div style="text-align: center;"><img src="assets/img_in_image_box_215_163_1001_490.jpg" alt="Image" width="64%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 5：定理 8 证明的图示。该图展示了一个被划分为 $n_0$ 个独立部分的整流器网络。每个部分只对输入空间的一个坐标敏感。每个部分的每一层都送入一个虚构的中间仿射单元（由下一层的预激活函数计算），该单元计算传往下一层的激活值。图中展示了所描绘整流器网络在 $n_0 = 2$ 时、在中间层所计算的函数。该函数由两次折叠组成；第一对隐藏单元沿平行于 x 轴的直线折叠输入空间 $\mathbb{R}^2$，第二对则沿平行于 y 轴的直线折叠。</div> </div>
@@ -319,7 +319,7 @@ $$  \left(\prod_{l=1}^{L-1}\left\lfloor\frac{n_{l}}{n_{0}}\right\rfloor^{n_{0}-m
 
 ### D Maxout 网络
 
-命题 7 的证明。这里我们研究一个具有 n 个输入、m 个输出的秩-k maxout 层的最大线性区域数。在整流器单元的情形下，解就是<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//3874602f-16f0-4f9c-ba57-67541f14b14b/markdown_0/imgs/img_in_image_box_213_189_931_488.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A36Z%2F-1%2F%2Fc210c677c4d6171b8d17bf3e38bb05378564d7b062736c37f7e0779c6f59898a" alt="Image" width="58%" /></div>
+命题 7 的证明。这里我们研究一个具有 n 个输入、m 个输出的秩-k maxout 层的最大线性区域数。在整流器单元的情形下，解就是<div style="text-align: center;"><img src="assets/img_in_image_box_213_189_931_488.jpg" alt="Image" width="58%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 6：一个具有 $n = 3$ 个输入、$m = 2$ 个输出的秩-2 maxout 层的图示。预激活函数把输入映射到 $mk$ 维空间，其中 $k = 2$ 是该层的秩。激活函数对每组 $k$ 个预激活值取最大。该图展示了三维 Shi 划分 $S_3 \subset \mathbb{R}^3$（图中画的是与 $\{\mathbf{x} \in \mathbb{R}^3 : \mathbf{x}_1 + \mathbf{x}_2 + \mathbf{x}_3 = 1\}$ 的交）。这个划分对应一个具有 $n = 3$ 个输入、$m = 3$ 个输出的秩-3 maxout 层（在某组参数选择下）的输入空间划分。每对平行超平面界定一个 maxout 单元的线性区域。</div> </div>
@@ -389,25 +389,25 @@ Zeiler 和 Fergus（2013）试图可视化上层单元的行为，具体地说�
 
 这一差异导致在实际实现上有若干小的不同。例如，Zeiler 和 Fergus（2013）通过简单地使用另一个整流器来近似整流器的逆。而我们不需要近似整流器的逆。相反，我们试图识别输入空间中映射到相同激活的区域。
 
-在我们的方法中，可以可视化输入空间中映射到某个隐藏单元相同激活的真实点。在图 10 中，我们展示输入空间中三个不同的点，它们使<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//3874602f-16f0-4f9c-ba57-67541f14b14b/markdown_3/imgs/img_in_image_box_257_160_869_1011.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A40Z%2F-1%2F%2Fab798b28882f7ce9a91a32ba66183f5cddc4f50ad7b0731bdf0c5ffe6adea23e" alt="Image" width="50%" /></div>
+在我们的方法中，可以可视化输入空间中映射到某个隐藏单元相同激活的真实点。在图 10 中，我们展示输入空间中三个不同的点，它们使<div style="text-align: center;"><img src="assets/img_in_image_box_257_160_869_1011.jpg" alt="Image" width="50%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 7：在一个于 TFD 数据集上训练的整流器 MLP 中，各隐藏层所学线性映射的可视化。每一行对应一个隐藏层。第一列显示未归一化的线性映射，最后一列显示归一化的线性映射，只展示每个映射的方向。颜色仅用于更好地区分不同的滤波器。</div> </div>
 
 
-第三个隐藏层中一个随机选取的隐藏单元激活恰好为 2.5。我们通过以下方式找到这些点：先找到三个映射到同一隐藏单元激活接近 2.5 的训练样本，然后从每个找到的样本出发，沿着线性映射（由式 (8) 计算）搜索一个恰好导致激活为 2.5 的点。显然，找到的点不是训练样本之一。从这三个点，我们可以看到所选的隐藏单元响应于一张张着大嘴、睁着一组眼睛的脸，同时对脸的其他特征（例如眉毛）保持不变。通过扰动分析，我们可以假定在每一个这样的点周围存在一个开集被该隐藏单元所识别。<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//cb45cdee-8ef9-497a-9724-2d05867745d9/markdown_0/imgs/img_in_image_box_222_205_1005_423.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A42Z%2F-1%2F%2Fa797a1c8168a1f4775fddab7fd98ac36721c391cdaa059faeddae7858937ef58" alt="Image" width="63%" /></div>
+第三个隐藏层中一个随机选取的隐藏单元激活恰好为 2.5。我们通过以下方式找到这些点：先找到三个映射到同一隐藏单元激活接近 2.5 的训练样本，然后从每个找到的样本出发，沿着线性映射（由式 (8) 计算）搜索一个恰好导致激活为 2.5 的点。显然，找到的点不是训练样本之一。从这三个点，我们可以看到所选的隐藏单元响应于一张张着大嘴、睁着一组眼睛的脸，同时对脸的其他特征（例如眉毛）保持不变。通过扰动分析，我们可以假定在每一个这样的点周围存在一个开集被该隐藏单元所识别。<div style="text-align: center;"><img src="assets/img_in_image_box_222_205_1005_423.jpg" alt="Image" width="63%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 8：在 TFD 数据集上训练的整流器 MLP 输出单元的线性映射。各列对应的类别标签为：(1) 愤怒，(2) 厌恶，(3) 恐惧，(4) 快乐，(5) 悲伤，(6) 惊讶，(7) 中性。</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//cb45cdee-8ef9-497a-9724-2d05867745d9/markdown_0/imgs/img_in_image_box_349_613_877_900.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A42Z%2F-1%2F%2F4d10e2994509f9bc92c6cc48908ecc5b7cb4ac52955bd51546a79327bb8e4ce1" alt="Image" width="43%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_349_613_877_900.jpg" alt="Image" width="43%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 9：在 TFD 上训练的整流器 MLP 第三个隐藏层中单个隐藏单元不同线性区域之间的差异。</div> </div>
 
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//cb45cdee-8ef9-497a-9724-2d05867745d9/markdown_0/imgs/img_in_image_box_448_1090_772_1311.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-20T10%3A20%3A42Z%2F-1%2F%2F6d0e24101ff19f817b09250eb075b327b416f7349753b95ba8a3f2a9c0181f4b" alt="Image" width="26%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_448_1090_772_1311.jpg" alt="Image" width="26%" /></div>
 
 
 <div style="text-align: center;"><div style="text-align: center;">图 10：输入空间中三个不同点的可视化，它们映射到第三个隐藏层中一个随机选取的隐藏单元的相同激活。顶行显示输入空间中的三个点（非训练/测试样本），对每个点，我们在下方画出其线性映射。</div> </div>

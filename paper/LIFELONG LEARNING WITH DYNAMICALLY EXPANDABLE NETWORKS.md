@@ -18,15 +18,15 @@ KAIST $^{1}$，韩国大田；UNIST $^{2}$，韩国蔚山；AITrics $^{3}$，韩
 
 那么，在深度神经网络的在线/增量学习中，我们如何确保通过网络进行的知识共享对所有任务都有益？近期工作建议，要么使用正则项防止参数值发生剧烈变化、同时仍能为新任务找到好解（Kirkpatrick et al., 2017），要么阻断对旧任务参数的任何修改（Rusu et al., 2016）。我们的策略与这两种方法都不同，因为我们会在每个任务 $t$ 上对网络进行再训练，使得每个新任务只利用并改变先前训练网络中相关的部分，同时在必要时仍允许扩展网络容量。这样，每个任务 $t$ 将使用与先前任务不同的子网络，同时仍与它们共享相当一部分子网络。图 1 展示了我们的模型与现有深度终身学习方法的对比。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//dab9434e-6266-450e-8eb5-a73999577f99/markdown_1/imgs/img_in_image_box_285_122_396_268.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A14Z%2F-1%2F%2F590277015666704984fcb1dfebaa7828e451823e5114262d58e1fc26979d0fd4" alt="Image" width="9%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_285_122_396_268.jpg" alt="Image" width="9%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(a) 无扩展的再训练</div> </div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//dab9434e-6266-450e-8eb5-a73999577f99/markdown_1/imgs/img_in_image_box_520_122_658_267.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A14Z%2F-1%2F%2F082ae01b331e802c73661863cabc66aab7da1035ae56d0d8ae224c32bfea4d09" alt="Image" width="11%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_520_122_658_267.jpg" alt="Image" width="11%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(b) 无再训练的扩展</div> </div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//dab9434e-6266-450e-8eb5-a73999577f99/markdown_1/imgs/img_in_image_box_786_124_900_267.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A15Z%2F-1%2F%2Ff78aa9a17bb128bca89e4940ab8a6dd0d9231c8fee125a4fca8f0d963a812bea" alt="Image" width="9%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_786_124_900_267.jpg" alt="Image" width="9%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(c) 带扩展的部分再训练</div> </div>
 
@@ -60,7 +60,7 @@ $$  \underset{W^{t}}{\mathrm{m i n i m i z e}}\mathcal{L}(\mathbf{W}^{t};\mathbf
 
 其中 $\mathcal{L}$ 是任务特定的损失函数，$W^t$ 是任务 $t$ 的参数，$\Omega(W^t)$ 是正则项（例如逐元素 $\ell_2$ 范数）以适当约束我们的模型 $W^t$。对于我们主要关注的神经网络，$W^t = \{W_l\}_{l=1}^L$ 是权重张量。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//dab9434e-6266-450e-8eb5-a73999577f99/markdown_3/imgs/img_in_image_box_301_167_919_320.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A17Z%2F-1%2F%2Fa092cb192467a078909e29b4e5604f5a24ed332afb57003974c0dae96681faea" alt="Image" width="50%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_image_box_301_167_919_320.jpg" alt="Image" width="50%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">图 2：动态可扩展网络的增量学习：左：选择性再训练。DEN 首先识别与新任务相关的神经元，并有选择地再训练与它们关联的网络参数。中：动态网络扩展。如果选择性再训练未能将损失降到设定阈值以下，我们以自顶向下的方式扩展网络容量，同时利用组稀疏正则化消除任何不必要的神经元。右：网络拆分/复制。DEN 为每个单元计算漂移量 $\rho_{i}^{t}$，以识别在训练中偏离其原始值过大的单元并将其复制。</div> </div>
 
@@ -206,33 +206,33 @@ if $\rho_{i}^{t}>\sigma$ then
 
 我们从预测准确率和效率两方面验证模型，其中效率由训练结束时的网络规模和训练时间衡量。我们首先在图 3 顶行报告基线和我们模型的平均每任务性能。DNN-STL 在 AWA 和 CIFAR-100 数据集上表现出最佳性能；它们表现好是意料之中的，因为它们被训练为对每个任务最优，而所有其他模型都是在线训练的，可能引起语义漂移。当任务数量较少时，MTL 通过多任务学习的知识共享表现最好；但当任务数量较大时，STL 表现更好，因为它比 MTL 具有更大的学习容量。我们的模型 DEN 的表现与这些批处理模型几乎相同，甚至在 MNIST-Variation 数据集上优于它们。结合正则化的再训练模型（如 L2 和 EWC）表现不佳，尽管后者优于前者。这是意料之中的，因为这两个模型无法动态增加容量。渐进网络比这两者表现更好，但在所有数据集上都逊于 DEN。性能差距在 AWA 上最为显著，因为任务数量较多（$T = 50$）可能使其更难找到合适的网络容量。如果网络太小，它将没有足够的学习容量来表示新任务；如果太大，则容易过拟合。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a796d80b-2b68-4e45-8585-fbc9d4925853/markdown_3/imgs/img_in_chart_box_202_170_454_387.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A31Z%2F-1%2F%2F16b1169090284d5c839814154e0ae30ec7f872bfddc47408c609a15969a26c4f" alt="Image" width="20%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_202_170_454_387.jpg" alt="Image" width="20%" /></div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a796d80b-2b68-4e45-8585-fbc9d4925853/markdown_3/imgs/img_in_chart_box_474_167_719_388.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A32Z%2F-1%2F%2Facad6d5402a42843ec152b1b81ca8bca3fd8d97e2b9849f337f609ca502c97f7" alt="Image" width="20%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_474_167_719_388.jpg" alt="Image" width="20%" /></div>
 
 AWA-Class 上的平均每任务性能
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a796d80b-2b68-4e45-8585-fbc9d4925853/markdown_3/imgs/img_in_chart_box_747_179_989_382.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A33Z%2F-1%2F%2Fc52e20ab3d70546aeebf51c6620b603d63e1e2b077c879158e536396e24f39f6" alt="Image" width="19%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_747_179_989_382.jpg" alt="Image" width="19%" /></div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a796d80b-2b68-4e45-8585-fbc9d4925853/markdown_3/imgs/img_in_chart_box_207_398_461_618.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A33Z%2F-1%2F%2F7387844d11bbe1192b9d2d5ef52d54638fb0f3e6a593b673659104a7f1cbfa8a" alt="Image" width="20%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_207_398_461_618.jpg" alt="Image" width="20%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(a) MNIST-Variation（T=10）</div> </div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a796d80b-2b68-4e45-8585-fbc9d4925853/markdown_3/imgs/img_in_chart_box_478_402_722_618.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A34Z%2F-1%2F%2F3cdba638f5952937fac224059da409c2669607aa8f3236cbeb317aacc8271945" alt="Image" width="19%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_478_402_722_618.jpg" alt="Image" width="19%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(b) CIFAR-100（T=10）</div> </div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a796d80b-2b68-4e45-8585-fbc9d4925853/markdown_3/imgs/img_in_chart_box_747_403_994_617.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A34Z%2F-1%2F%2F89b564015736d556712159df141eb3947b95e96960f161bfa345574ec81bbeba" alt="Image" width="20%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_747_403_994_617.jpg" alt="Image" width="20%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(c) AWA（T=50）</div> </div>
 
 <div style="text-align: center;"><div style="text-align: center;">图 3：顶行：模型随任务数 $t$ 的平均每任务性能，在五次随机划分上取平均。图例中的数字表示模型完成学习后（$t = T$）的平均每任务性能。底行：准确率随网络容量的变化。网络容量相对于 MTL 的容量给出，我们将后者视为 100%。</div> </div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a796d80b-2b68-4e45-8585-fbc9d4925853/markdown_3/imgs/img_in_chart_box_225_786_404_930.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A34Z%2F-1%2F%2F6fef53bdf684fda398d739cef16ad0b1c26fb2ce8296a14cc62b9f5816b69547" alt="Image" width="14%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_225_786_404_930.jpg" alt="Image" width="14%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(a) AUROC 随时间变化</div> </div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a796d80b-2b68-4e45-8585-fbc9d4925853/markdown_3/imgs/img_in_chart_box_428_786_601_930.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A34Z%2F-1%2F%2F9e91c174ebbbf8d7aff98cb1e4dd1bae028c146166c90381efa54a3e0082a212" alt="Image" width="14%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_428_786_601_930.jpg" alt="Image" width="14%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(b) 选中的神经元</div> </div>
 
@@ -246,15 +246,15 @@ AWA-Class 上的平均每任务性能
 
 选择性再训练的效果。 我们通过测量 MNIST-Variation 数据集上的训练速度和 ROC 曲线下面积（AUROC），进一步考察选择性训练的高效性和有效性。为此，我们将不含网络扩展的模型（我们称为 DNN-Selective）与在 DNN-L2 和 DNN-L1（式 (2)）上的再训练在准确率和效率两方面进行比较。图 4(a)
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a320b3e0-5bf1-4180-ba22-11a51fb4c1e5/markdown_0/imgs/img_in_chart_box_204_136_457_363.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A24Z%2F-1%2F%2F16735f965fe47aa9003456191b75108a109a7f19ba95352afa3060f46190f1d1" alt="Image" width="20%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_204_136_457_363.jpg" alt="Image" width="20%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(a) 任务 1</div> </div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a320b3e0-5bf1-4180-ba22-11a51fb4c1e5/markdown_0/imgs/img_in_chart_box_479_137_730_364.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A24Z%2F-1%2F%2F3ce659e1635ab90139aa6e59a140973d9d4cc957d460803fe2f25a5e5e1ca0d8" alt="Image" width="20%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_479_137_730_364.jpg" alt="Image" width="20%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(b) 任务 4</div> </div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a320b3e0-5bf1-4180-ba22-11a51fb4c1e5/markdown_0/imgs/img_in_chart_box_750_136_998_364.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A25Z%2F-1%2F%2F1f3faba198543aff2fbee87a72a5923bebbe0b9e0a68e611249a6b3da7bfd8f9" alt="Image" width="20%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_750_136_998_364.jpg" alt="Image" width="20%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">(c) 任务 7</div> </div>
 
@@ -318,8 +318,8 @@ Guanyu Zhou, Kihyuk Sohn, and Honglak Lee. Online incremental feature learning w
 
 我们提供在置换 MNIST（Permuted MNIST）数据集（Lecun et al., 1998）上的额外实验结果。该数据集由 70,000 张 0 到 9 的手写数字图像构成，其中 60,000 张用于训练，10,000 张用于测试。该数据集与原始 MNIST 的不同之处在于，十个任务中的每一个都是对输入像素不同随机置换的多类分类。图 6 显示了该实验的结果。我们的 DEN 优于所有终身学习基线，而只使用了基础网络容量的 1.39 倍。此外，DEN-Finetune 在所有模型（包括 DNN-STL 和 DNN-MTL）中取得最佳 AUROC。
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a320b3e0-5bf1-4180-ba22-11a51fb4c1e5/markdown_2/imgs/img_in_chart_box_256_891_587_1182.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A30Z%2F-1%2F%2Fafcb516ea67887545d3cf4de02da426d26ad52f0d1ca0722ab28049efd96a198" alt="Image" width="27%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_256_891_587_1182.jpg" alt="Image" width="27%" /></div>
 
-<div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-16-online//a320b3e0-5bf1-4180-ba22-11a51fb4c1e5/markdown_2/imgs/img_in_chart_box_613_892_934_1181.jpg?authorization=bce-auth-v1%2FALTAKDN8mY5KlNI7zaRpLmOqrw%2F2026-11-16T05%3A49%3A30Z%2F-1%2F%2F2dc863b9368e12389358d62dc04675bfcddf77caef0feda72554494315b7ef3c" alt="Image" width="26%" /></div>
+<div style="text-align: center;"><img src="assets/img_in_chart_box_613_892_934_1181.jpg" alt="Image" width="26%" /></div>
 
 <div style="text-align: center;"><div style="text-align: center;">图 6：置换 MNIST 上的结果。所有模型在置换 MNIST 上相对 MTL 的平均每任务 AUROC 和网络容量。</div> </div>
