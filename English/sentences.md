@@ -18,7 +18,7 @@ This wasn't Koch Industories' first brush with **complaints of improper competit
 我们经常利用模型的失败来评估每个样本的难度。
 ?
 We often leverage model failures to assess per-sample hardness
-<!--SR:!2026-12-19,15,290-->
+<!--SR:!2027-02-19,62,310-->
 
 ---
 
@@ -55,7 +55,7 @@ I said the trick in the U.S. is to say China is already ahead and we're falling 
 Nick Land 在他的著作中谈到了这一点
 ?
 Nick Land speaks of this in his writings
-<!--SR:!2026-12-18,14,290-->
+<!--SR:!2027-02-14,58,310-->
 
 ---
 
@@ -85,14 +85,14 @@ The project.dependencies table represents the dependencies that are used when up
 预测编码最初的动机之一在于其潜在的生物学合理性。
 ?
 One of the original motivations behind predivtive coding is its potential biological plausibility
-<!--SR:!2026-12-20,16,290-->
+<!--SR:!2027-02-23,65,310-->
 
 ---
 
 如果你更倾向于将 N.O.M.A.D. 部署为“服务器”，并通过其他客户端来访问它，那么就完全不需要桌面环境了。
 ?
 There's no need for desktop environment if you'd rather setup N.O.M.A.D as a "server" and access it through other clients.
-<!--SR:!2026-12-18,14,290-->
+<!--SR:!2027-02-14,58,310-->
 
 ---
 
@@ -106,7 +106,7 @@ It seems almost inevitable that North African economies will still be primarily 
 这些改革主要归功于一个人的坚定决心。
 ?
 The reforms owe a great deal to the revolution of one man.
-<!--SR:!2026-12-20,16,290-->
+<!--SR:!2027-02-24,66,310-->
 
 ---
 
@@ -127,7 +127,7 @@ Yet it is this privileged sliver of activity that we rely on to reason delibrate
 在这个文件中，只实现了无状态层，因为它们不需要任何特别的临时适配。
 ?
 In this file only stateless layers are implemented as they don't need any particular ad-hoc adaptation
-<!--SR:!2026-12-19,62,270-->
+<!--SR:!2027-08-10,234,290-->
 
 ---
 
@@ -157,7 +157,7 @@ Indeed, verbal report has often served as a primary empirical signature of consc
 它受自上而下的控制
 ?
 It is subject to top-down control.
-<!--SR:!2026-12-19,15,290-->
+<!--SR:!2027-02-19,62,310-->
 
 ---
 
@@ -192,7 +192,7 @@ Set the value of the parameter corresponding to the given key, after being proce
 一组规则可以指定为一个元组，其中包含输入规则或输出规则
 ?
 A set of rules can be specified as a tuple of either input or output rules.
-<!--SR:!2026-12-18,39,250-->
+<!--SR:!2027-05-06,139,270-->
 
 ---
 
@@ -236,7 +236,7 @@ The stage transition nightmare reveals the next floor's boss fight and Treasure 
 免疫水迹和地板尖刺
 ?
 Immune to creep and floor spikes
-<!--SR:!2026-12-18,14,290-->
+<!--SR:!2027-02-13,57,310-->
 
 ---
 
@@ -288,7 +288,7 @@ The function returns the same results as the original, up to standard floating-p
 动画《罪恶王冠》在粉丝群体中或许褒贬参半，但100%的人都爱它的原声带。
 ?
 The anime Guilty Crown may have a 50/50 ratio of like and dislike in the fandom BUT 100% loves the OST
-<!--SR:!2026-12-18,14,290-->
+<!--SR:!2027-02-12,56,310-->
 
 ---
 
@@ -370,7 +370,7 @@ This update introduces support for opening individual Markdown files.
 我们已尽一切努力避免错误，但仍强烈建议用户独立核实各个工具箱（toolbox）功能的准确性与适用性。
 ?
 All efforts have been made to avoid errors, but users are strongly urged to independently verify the accuracy and suitability of individual toolbox functions.
-<!--SR:!2026-12-21,56,310-->
+<!--SR:!2027-01-17,27,290-->
 
 ---
 
@@ -623,7 +623,7 @@ In fact, I've realized I never truly understood them before. I wasn't watching t
 我早该去读大学的。
 ?
 I should have gone to university.
-<!--SR:!2026-12-19,27,290-->
+<!--SR:!2027-04-07,109,310-->
 
 ---
 
@@ -702,7 +702,7 @@ This customized approach aims to cater to individual preferences and enhance the
 存在着加深社会审美压力、并使难以企及的审美标准长期延续下去的风险。
 ?
 There is a risk of deepening **societal** beauty pressures and perpetuating unattainable beauty standards.
-<!--SR:!2026-12-21,24,270-->
+<!--SR:!2027-03-21,90,290-->
 
 ---
 
@@ -782,8 +782,8 @@ For thousands of years, donkeys **have been** critical for propelling human civi
 
 如果这听起来有点夸张，那不妨这样想：代表约 3000 名电影工作者的工会——美术指导工会已经暂停了一项培训计划，并发表声明解释说：“我们无法凭良心鼓励你们从事我们这个行业。”
 ?
-If that sounds melodramatic, consider this: The Art Directors Guild, a labor union representing about 3,000 film workers, has suspended a training program and issued a statement explaining that "we cannot in good conscience encourage you to pursue our profession."
-<!--SR:!2026-12-20,16,290-->
+If that sounds melodramatic, consider this: The Art Directors Guild, a labor union representing about 3,000 film workers, has **suspended** a training program and issued a statement explaining that "we cannot **in good conscience** encourage you to pursue our profession."
+<!--SR:!2027-02-04,46,290-->
 
 ---
 
@@ -888,21 +888,21 @@ But inventions shape all of us and it is worth noticing when techno-social habit
 他分析过的一些树木，年轮中留有 20 多道火烧疤痕。
 ?
 Some of the trees he analyzed **bore** more than 20 fire scars among their **rings**.
-<!--SR:!2026-12-18,11,270-->
+<!--SR:!2027-01-28,41,290-->
 
 ---
 
 NAFSN 的各采样点所经历的火灾次数，不足在无灭火干预情况下本应发生次数的四分之一。
 ?
 The NAFSN sites experienced less than a quarter of the number of fires that would have been expected without fire suppression.
-<!--SR:!2026-12-19,11,270-->
+<!--SR:!2027-01-18,30,270-->
 
 ---
 
 这一缺口证明了现代消防工作的有效性。
 ?
 This **deficit** is a testament to the effectiveness of modern firefighting.
-<!--SR:!2026-12-20,12,270-->
+<!--SR:!2027-02-03,45,290-->
 
 ---
 
@@ -916,7 +916,7 @@ This **deficit** is a testament to the effectiveness of modern firefighting.
 马丁负责监督使用所谓的“计划烧除”，以增强景观的韧性。
 ?
 Martin **oversaw** the use of **what is known as** prescribed burns to make the landscape more resilient.
-<!--SR:!2026-12-19,11,270-->
+<!--SR:!2027-01-31,43,290-->
 
 ---
 
@@ -932,56 +932,56 @@ These fires were carefully planned and intentionally ignited during periods when
 许多人连报纸都不看，看杂志就更是一种奢求了。
 ?
 Many skip newspapers, and magazines are a stretch
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-28,10,270-->
 
 ---
 
 实在没办法的时候，他们可能会在长途飞行前随手拿本商业书，指望它像菜谱一样，提供一套万无一失的配方。
 ?
 At a pinch, they might pick up a business book before a long flight, in the hope that, like a cookbook, it will provide a foolproof recipe.
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-28,10,270-->
 
 ---
 
 但在这些狭窄的兴趣水池之外，还有一片广阔的海洋在等着你，那里满是蓄势待发的想法、精神的冒险和想象力的焕新。
 ?
 But outside those narrow pools of interest, a vast ocean awaits, bountiful with simmering ideas, mental adventure and imaginative refreshment.
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-30,12,270-->
 
 ---
 
 一首诗描绘出一幅现实的图景，一种“瞥见的替代方案”，它与你自己所见的现实构成矛盾，矛盾可小可大。
 ?
 A poem draws a picture of reality, a "glimpsed alternative" that sets up a contradiction with your own, in ways little and large.
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-27,9,250-->
 
 ---
 
 我们正处在一个科普写作的黄金时代，这些作品如此清晰易懂，就连外行读者也能享受发现过程的那种不可预测性。
 ?
 We are living through a golden age of science writing, so lucid and accessible that even lay readers can relish the unpredictability of discovery.
-<!--SR:!2026-12-19,4,270-->
+<!--SR:!2026-12-29,10,270-->
 
 ---
 
 那就站到科学家的立场上，看看突破在多大程度上源自偶然、冲突和纯粹的脑力耐力。
 ?
 Stand in the shoes of scientists and witness the degree to which breakthroughs emerge from accidents, conflict and sheer mental stamina.
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-27,9,250-->
 
 ---
 
 设身处地站在他人的立场上，会精细地调校我们的社会理解力。
 ?
 Standing in the shoes of others fine tunes our social understanding
-<!--SR:!2026-12-19,4,270-->
+<!--SR:!2027-01-02,14,290-->
 
 ---
 
 研究还发现，阅读能让我们更乐于助人、减少偏见，甚至延年益寿——而如果手里有一本好书，这份长寿我们会享受得更加充分。
 ?
 Reading has also been found to make us more helpful, to reduce bias, and even to increase longevity — something we will enjoy **all the more** if we have a good book in our hands.
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-30,12,270-->
 
 ---
 
@@ -990,38 +990,187 @@ Reading has also been found to make us more helpful, to reduce bias, and even to
 追溯这一术语的历史，我们可以看到“科学素养”的定义如何随时间推移而不断变化，这使得在确定科学教育目标时更加众说纷纭、莫衷一是。
 ?
 Tracing the history of the term, we can see how the definition of scientific literacy has shifted over time, muddying the waters when it comes to determining the goals of science education.
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-29,11,270-->
 
 ---
 
 重回那一版本的科学素养——它更注重教授科学是什么、如何运作，而不那么注重记忆科学事实——似乎正是当今社会迫切需要的东西。
 ?
 A return to that version of scientific literacy, which focused more on teaching what science is and how it works and less on memorizing scientific facts, seems like something society today desperately needs.
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-29,11,270-->
 
 ---
 
 教育工作者提出了让高中学生完成详细的实验室练习的主张，他们认为这种练习之所以有益，主要是因为它能增强逻辑推理能力和观察能力。
 ?
 Educators advanced the idea of having students complete detailed laboratory exercises in high schools in the belief that such work was beneficial primarily as a way to enhance logical reasoning and observational skills.
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-27,7,250-->
 
 ---
 
 直到 20 世纪 40 年代“科学素养”这一说法出现，科学才拥有了它所需要的那个强有力的口号，足以引起公众关注，并使改善科学教育成为一项重要的国家目标。
 ?
 It wasn't until the phrase "scientific literacy" came along in the 1940s that science had the formidable slogan it needed to command public attention and make improving science education an important national goal.
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-26,8,250-->
 
 ---
 
 美国对科学素养的高度关注，最初源于科学技术在第二次世界大战中的关键作用，以及人们所认为的美国士兵素质上的欠缺。
 ?
 The intense focus on scientific literacy in the United States originally grew out of the critical role of science and technology during World War II, as well as the perceived deficiencies of American soldiers.
-<!--SR:!2026-12-18,3,250-->
+<!--SR:!2026-12-28,10,270-->
 
 ---
 
+## 句子 142–147
+
+很高兴你喜欢那些信。
+?
+I'm delighted you liked those letters.
+<!--SR:!2026-12-24,4,270-->
+
+---
+
+它们是一批由普通中国家庭保存了一个世纪的手写书信。
+?
+They are a collection of handwritten letters preserved by ordinary Chinese families over the past century.
+<!--SR:!2026-12-24,4,270-->
+
+---
+
+免费入场。
+?
+Admission is free.
+<!--SR:!2026-12-24,4,270-->
+
+---
+
+这两张图表展示了一项关于消费者对养老机器人的接受度及首要关注点的调查。
+?
+The two charts **present a survey** on consumers' acceptance of eldercare robots and their primary concerns.
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+安全以 46.3% 高居关注点首位，其次是价格（24.9%）和便利（10.7%）。
+?
+Safety tops the list of concerns at 46.3%, followed by price at 24.9% and convenience at 10.7%.
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+谈到与人类生活密切相关的新技术时，安全自然排在首位。
+?
+When it comes to a new technology closely related to human life, safety naturally comes first.
+<!--SR:!2026-12-24,4,270-->
+
+---
+
+## 句子 148
+
+极具影响力的观点：被当作实验对象这一行为本身改变了受试者的行为。
+?
+the extremely influential idea that the very act of **being experimented upon** changed subjects' behavior
+<!--SR:!2026-12-24,4,270-->
+
+---
+
+## 句子 149–152
+
+然而，20 世纪出版的许多最重要的评论文集，很大一部分内容其实都来自报纸评论。
+?
+Yet a considerable number of the most significant collections of criticism published in the 20th century consisted in large part of newspaper reviews.
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+我们离 20 世纪初至二战前夕在英国发表的、不拘一格的报纸评论就更远了：那个年代新闻纸极其便宜，而文采斐然的文艺评论被视为其所刊载刊物的一种装饰。
+?
+We are even farther **removed** from the **unfocused** newspaper reviews published in England between **the turn of** the 20th century and **the eve of** World War II, at a time when newsprint was dirt-cheap and stylish arts criticism was considered an **ornament** to the publications in which it appeared.
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+在那些遥远的年代，人们理所当然地认为，大报的评论家会就他们报道的事件写出详尽而篇幅充实的文章。
+?
+In those far-off days, it **was taken for granted** that the critics of major papers would write **in detail and at length** about the events they covered.
+<!--SR:!2026-12-24,4,270-->
+
+---
+
+纽曼写道：「有足够的头脑或文学天赋、能在新闻业中站得住脚的作家实在太少，以至于我忍不住想把『新闻业』定义为『那些没人读的作家用来称呼那些有人读的作家的一个贬义词』。」
+?
+"So few authors have brains enough or literary gift enough to **keep their own end up** in journalism," Newman wrote, "that **I am tempted to define 'journalism' as 'a term of contempt applied by writers who are not read to writers who are'**."
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+## 句子 153–160
+
+如今，美国最高专利法院似乎已完全准备好收缩商业方法专利。
+?
+Now the nation’s top patent court **appears** completely ready to **scale back** on business-method patents
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+在一项令知识产权律师议论纷纷的举措中，美国联邦巡回上诉法院表示，它将利用某一特定案件对商业方法专利进行广泛审查。
+?
+In a move that has intellectual-property lawyers **abuzz**, the US Court of **Appeals** for the Federal Circuit said it would use a particular case to conduct a **broad** review of business-method patents.
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+对商业方法专利权利要求的限制将是一次戏剧性的 180 度大转弯。
+?
+Curbs on business-method claims would be **a dramatic about-face**
+<!--SR:!2026-12-24,4,270-->
+
+---
+
+那项裁决引发了商业方法专利申请的爆炸式增长，最初是新兴的互联网公司试图圈占特定类型在线交易的专有权。
+?
+That ruling produced an explosion in business-method patent filings, initially by emerging Internet companies trying to stake out exclusive rights to specific types of online transactions.
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+后来，更多成立已久的公司也争先恐后地把这类专利加入自己的卷宗，哪怕只是作为防御手段，以防竞争对手抢先一步。
+?
+Later, more established companies raced to add such patents to their files, if only as a defensive move against rivals that might beat them to the punch.
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+2005 年，IBM 在一份法庭文件中指出，它已被授予 300 多项商业方法专利，尽管它对授予这些专利的法律依据存有质疑。
+?
+In 2005, IBM noted in a court **filing**（file ‘提交’ 的名词形式）that it had been issued more than 300 business-method patents, despite the fact that it questioned the legal basis for granting them.
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+它们在法庭案件中表明立场，反对这种做法。
+?
+They took positions in court cases opposing the practice.
+<!--SR:!2026-12-24,4,270-->
+
+---
+
+大法官们表示，太多专利因“发明”显而易见而被维持有效。
+?
+The justices **signaled** that too many patents were being **upheld** for "inventions" that are obvious.
+<!--SR:!2026-12-23,3,250-->
+
+---
+
+## 句子 161
+
+除了像奥普拉·温弗瑞这样的少数名人——她的巨大影响力主要来自媒体，而非人际影响——之外，即便是人群中最有影响力的人，也并不会与那么多的人交往。
+?
+With the exception of a few celebrities like Oprah Winfrey — whose outsize presence is primarily a function of media, not interpersonal influence — even the most influential members of a population simply don’t interact with that many others.
+<!--SR:!2026-12-24,3,250-->
+
+---
 
 
 

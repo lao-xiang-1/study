@@ -22,7 +22,7 @@ $$ \int_L f(x,y)\,\mathrm{d}s=\lim_{\lambda\to0}\sum_{i=1}^{n}f(\xi_i,\eta_i)\De
 其中 $f(x,y)$ 叫做**被积函数**，$L$ 叫做**积分弧段**。
 
 在第二目中我们将看到，当 $f(x,y)$ 在光滑曲线弧 $L$ 上连续时，对弧长的曲线积分 $\int_L f(x,y)\,\mathrm{d}s$ 是存在的。以后我们总假定 $f(x,y)$ 在 $L$ 上是连续的。
-<!--SR:!2026-12-19,16,290-->
+<!--SR:!2027-02-23,66,310-->
 
 ---
 
@@ -42,7 +42,7 @@ $$ \int_L f(x,y)\,\mathrm{d}s\leqslant\int_L g(x,y)\,\mathrm{d}s. $$
 
 特别地，有
 $$ \left|\int_L f(x,y)\,\mathrm{d}s\right|\leqslant\int_L|f(x,y)|\,\mathrm{d}s. $$
-<!--SR:!2026-12-18,15,290-->
+<!--SR:!2027-02-17,61,310-->
 
 ---
 
