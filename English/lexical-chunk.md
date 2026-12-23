@@ -518,7 +518,7 @@
 - **例句**：
   - After a brief **spell** of sunshine, the rain returned.（晴了一小阵之后，雨又下起来了。）
   - How do you **spell** your surname?（你的姓怎么拼？）
-<!--SR:!2026-12-23,37,290-->
+<!--SR:!2027-05-20,148,310-->
 
 ---
 
@@ -638,7 +638,7 @@
 - **例句**：
   - The team has won on three **successive** weekends.（该队已连续三个周末获胜。）
   - **Successive** governments have failed to solve the problem.（历届政府都未能解决这个问题。）
-<!--SR:!2026-12-23,37,290-->
+<!--SR:!2027-05-21,149,310-->
 
 ---
 

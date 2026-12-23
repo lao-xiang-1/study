@@ -391,7 +391,7 @@ The matrix operators for multiplication, division, and power each have a corresp
 其他编程语言大多一次只处理一个数字，而 MATLAB 的设计初衷主要是针对整个矩阵和数组进行运算。
 ?
 While other programming languages mostly work with numbers one at a time, matlab is designed to operate primarily on whole matrices and arrays
-<!--SR:!2026-12-23,56,310-->
+<!--SR:!2027-08-20,240,330-->
 
 ---
 
@@ -507,7 +507,7 @@ Then there are the behavioural biases that permeate decision-making at all level
 这类人往往为复杂而喜欢复杂，却常常并不完全理解这种复杂性对整个金融体系稳定性的影响。
 ?
 Such people tend to like complexity **for its own sake**, but they often do not fully understand the **implications** of that complexity for the stability of the financial system as a whole.
-<!--SR:!2026-12-23,32,270-->
+<!--SR:!2027-01-08,16,250-->
 
 ---
 
@@ -616,7 +616,7 @@ It was made by people and designed by people, and it reflects their limited view
 事实上，我意识到我以前从未真正理解过它们。我看的不是故事——我只是沉浸在氛围里，把情绪错当成了意义。
 ?
 In fact, I've realized I never truly understood them before. I wasn't watching the story -- I was caught up in the atmosphere. I mistook the mood for meaning.
-<!--SR:!2026-12-23,30,270-->
+<!--SR:!2027-04-15,113,290-->
 
 ---
 
@@ -1048,14 +1048,14 @@ Admission is free.
 这两张图表展示了一项关于消费者对养老机器人的接受度及首要关注点的调查。
 ?
 The two charts **present a survey** on consumers' acceptance of eldercare robots and their primary concerns.
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2026-12-31,8,250-->
 
 ---
 
 安全以 46.3% 高居关注点首位，其次是价格（24.9%）和便利（10.7%）。
 ?
 Safety tops the list of concerns at 46.3%, followed by price at 24.9% and convenience at 10.7%.
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2027-01-03,11,270-->
 
 ---
 
@@ -1080,14 +1080,14 @@ the extremely influential idea that the very act of **being experimented upon** 
 然而，20 世纪出版的许多最重要的评论文集，很大一部分内容其实都来自报纸评论。
 ?
 Yet a considerable number of the most significant collections of criticism published in the 20th century consisted in large part of newspaper reviews.
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2026-12-31,8,250-->
 
 ---
 
 我们离 20 世纪初至二战前夕在英国发表的、不拘一格的报纸评论就更远了：那个年代新闻纸极其便宜，而文采斐然的文艺评论被视为其所刊载刊物的一种装饰。
 ?
 We are even farther **removed** from the **unfocused** newspaper reviews published in England between **the turn of** the 20th century and **the eve of** World War II, at a time when newsprint was dirt-cheap and stylish arts criticism was considered an **ornament** to the publications in which it appeared.
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2027-01-01,9,250-->
 
 ---
 
@@ -1101,7 +1101,7 @@ In those far-off days, it **was taken for granted** that the critics of major pa
 纽曼写道：「有足够的头脑或文学天赋、能在新闻业中站得住脚的作家实在太少，以至于我忍不住想把『新闻业』定义为『那些没人读的作家用来称呼那些有人读的作家的一个贬义词』。」
 ?
 "So few authors have brains enough or literary gift enough to **keep their own end up** in journalism," Newman wrote, "that **I am tempted to define 'journalism' as 'a term of contempt applied by writers who are not read to writers who are'**."
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2026-12-30,7,250-->
 
 ---
 
@@ -1110,14 +1110,14 @@ In those far-off days, it **was taken for granted** that the critics of major pa
 如今，美国最高专利法院似乎已完全准备好收缩商业方法专利。
 ?
 Now the nation’s top patent court **appears** completely ready to **scale back** on business-method patents
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2027-01-04,12,270-->
 
 ---
 
 在一项令知识产权律师议论纷纷的举措中，美国联邦巡回上诉法院表示，它将利用某一特定案件对商业方法专利进行广泛审查。
 ?
 In a move that has intellectual-property lawyers **abuzz**, the US Court of **Appeals** for the Federal Circuit said it would use a particular case to conduct a **broad** review of business-method patents.
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2026-12-30,7,250-->
 
 ---
 
@@ -1131,21 +1131,21 @@ Curbs on business-method claims would be **a dramatic about-face**
 那项裁决引发了商业方法专利申请的爆炸式增长，最初是新兴的互联网公司试图圈占特定类型在线交易的专有权。
 ?
 That ruling produced an explosion in business-method patent filings, initially by emerging Internet companies trying to stake out exclusive rights to specific types of online transactions.
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2027-01-03,11,270-->
 
 ---
 
 后来，更多成立已久的公司也争先恐后地把这类专利加入自己的卷宗，哪怕只是作为防御手段，以防竞争对手抢先一步。
 ?
 Later, more established companies raced to add such patents to their files, if only as a defensive move against rivals that might beat them to the punch.
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2027-01-03,11,270-->
 
 ---
 
 2005 年，IBM 在一份法庭文件中指出，它已被授予 300 多项商业方法专利，尽管它对授予这些专利的法律依据存有质疑。
 ?
 In 2005, IBM noted in a court **filing**（file ‘提交’ 的名词形式）that it had been issued more than 300 business-method patents, despite the fact that it questioned the legal basis for granting them.
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2026-12-31,8,250-->
 
 ---
 
@@ -1159,7 +1159,7 @@ They took positions in court cases opposing the practice.
 大法官们表示，太多专利因“发明”显而易见而被维持有效。
 ?
 The justices **signaled** that too many patents were being **upheld** for "inventions" that are obvious.
-<!--SR:!2026-12-23,3,250-->
+<!--SR:!2027-01-01,9,250-->
 
 ---
 
