@@ -1027,21 +1027,21 @@ The intense focus on scientific literacy in the United States originally grew ou
 很高兴你喜欢那些信。
 ?
 I'm delighted you liked those letters.
-<!--SR:!2026-12-24,4,270-->
+<!--SR:!2027-01-09,16,290-->
 
 ---
 
 它们是一批由普通中国家庭保存了一个世纪的手写书信。
 ?
 They are a collection of handwritten letters preserved by ordinary Chinese families over the past century.
-<!--SR:!2026-12-24,4,270-->
+<!--SR:!2027-01-07,14,290-->
 
 ---
 
 免费入场。
 ?
 Admission is free.
-<!--SR:!2026-12-24,4,270-->
+<!--SR:!2027-01-09,16,290-->
 
 ---
 
@@ -1062,7 +1062,7 @@ Safety tops the list of concerns at 46.3%, followed by price at 24.9% and conven
 谈到与人类生活密切相关的新技术时，安全自然排在首位。
 ?
 When it comes to a new technology closely related to human life, safety naturally comes first.
-<!--SR:!2026-12-24,4,270-->
+<!--SR:!2027-01-07,14,290-->
 
 ---
 
@@ -1071,7 +1071,7 @@ When it comes to a new technology closely related to human life, safety naturall
 极具影响力的观点：被当作实验对象这一行为本身改变了受试者的行为。
 ?
 the extremely influential idea that the very act of **being experimented upon** changed subjects' behavior
-<!--SR:!2026-12-24,4,270-->
+<!--SR:!2027-01-07,14,290-->
 
 ---
 
@@ -1094,7 +1094,7 @@ We are even farther **removed** from the **unfocused** newspaper reviews publish
 在那些遥远的年代，人们理所当然地认为，大报的评论家会就他们报道的事件写出详尽而篇幅充实的文章。
 ?
 In those far-off days, it **was taken for granted** that the critics of major papers would write **in detail and at length** about the events they covered.
-<!--SR:!2026-12-24,4,270-->
+<!--SR:!2027-01-09,16,290-->
 
 ---
 
@@ -1124,7 +1124,7 @@ In a move that has intellectual-property lawyers **abuzz**, the US Court of **Ap
 对商业方法专利权利要求的限制将是一次戏剧性的 180 度大转弯。
 ?
 Curbs on business-method claims would be **a dramatic about-face**
-<!--SR:!2026-12-24,4,270-->
+<!--SR:!2027-01-05,12,270-->
 
 ---
 
@@ -1152,7 +1152,7 @@ In 2005, IBM noted in a court **filing**（file ‘提交’ 的名词形式）t
 它们在法庭案件中表明立场，反对这种做法。
 ?
 They took positions in court cases opposing the practice.
-<!--SR:!2026-12-24,4,270-->
+<!--SR:!2027-01-04,11,270-->
 
 ---
 
@@ -1168,7 +1168,7 @@ The justices **signaled** that too many patents were being **upheld** for "inven
 除了像奥普拉·温弗瑞这样的少数名人——她的巨大影响力主要来自媒体，而非人际影响——之外，即便是人群中最有影响力的人，也并不会与那么多的人交往。
 ?
 With the exception of a few celebrities like Oprah Winfrey — whose outsize presence is primarily a function of media, not interpersonal influence — even the most influential members of a population simply don’t interact with that many others.
-<!--SR:!2026-12-24,3,250-->
+<!--SR:!2027-01-01,8,250-->
 
 ---
 
