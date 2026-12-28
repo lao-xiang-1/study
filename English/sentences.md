@@ -363,7 +363,7 @@ Siblings are cards generated from the same card text i.e. cloze deletions
 本次更新引入了对打开单个 Markdown 文件的支持。
 ?
 This update introduces support for opening individual Markdown files.
-<!--SR:!2026-12-26,59,310-->
+<!--SR:!2027-06-27,183,310-->
 
 ---
 
@@ -407,7 +407,7 @@ Now those years are far behind me, and the details have grown soft at the edges.
 ?
 "It's so over."
 As they proceed to pull 6 months worth of data out of thin air within 2 minutes.
-<!--SR:!2026-12-28,20,270-->
+<!--SR:!2027-03-13,75,290-->
 
 ---
 
@@ -465,7 +465,7 @@ This may be because of my stutter, or it may just be a personality problem.
 当你不得不一遍又一遍地重复同一个词时，你就再也不想去说话了——你得到的全是负反馈。
 ?
 When you have to repeat a word over and over, you stop wanting to speak at all -- all you get is negative feedback.
-<!--SR:!2026-12-25,39,290-->
+<!--SR:!2027-04-16,112,290-->
 
 ---
 
@@ -500,7 +500,7 @@ Most financial crises **have plenty in common**: they tend to start in the banki
 其次是行为偏差（biases），它渗透在银行业各级的决策之中。
 ?
 Then there are the behavioural biases that permeate decision-making at all levels of the banking industry.
-<!--SR:!2026-12-26,24,230-->
+<!--SR:!2027-02-19,55,230-->
 
 ---
 
@@ -923,7 +923,7 @@ Martin **oversaw** the use of **what is known as** prescribed burns to make the 
 这类火经过精心规划，并在天气条件使火势易于控制的时段有意点燃，有助于清除这座重要公园设施周边堆积的部分可燃物。
 ?
 These fires were carefully planned and intentionally ignited during periods when weather kept the blazes easy to control, and helped eliminate some of the fuel that had built up around the important park's facilities.
-<!--SR:!2026-12-25,12,230-->
+<!--SR:!2027-02-03,40,250-->
 
 ---
 
@@ -932,14 +932,14 @@ These fires were carefully planned and intentionally ignited during periods when
 许多人连报纸都不看，看杂志就更是一种奢求了。
 ?
 Many skip newspapers, and magazines are a stretch
-<!--SR:!2026-12-28,10,270-->
+<!--SR:!2027-02-04,38,290-->
 
 ---
 
 实在没办法的时候，他们可能会在长途飞行前随手拿本商业书，指望它像菜谱一样，提供一套万无一失的配方。
 ?
 At a pinch, they might pick up a business book before a long flight, in the hope that, like a cookbook, it will provide a foolproof recipe.
-<!--SR:!2026-12-28,10,270-->
+<!--SR:!2027-02-04,38,290-->
 
 ---
 
@@ -953,7 +953,7 @@ But outside those narrow pools of interest, a vast ocean awaits, bountiful with 
 一首诗描绘出一幅现实的图景，一种“瞥见的替代方案”，它与你自己所见的现实构成矛盾，矛盾可小可大。
 ?
 A poem draws a picture of reality, a "glimpsed alternative" that sets up a contradiction with your own, in ways little and large.
-<!--SR:!2026-12-27,9,250-->
+<!--SR:!2027-01-29,32,270-->
 
 ---
 
@@ -967,7 +967,7 @@ We are living through a golden age of science writing, so lucid and accessible t
 那就站到科学家的立场上，看看突破在多大程度上源自偶然、冲突和纯粹的脑力耐力。
 ?
 Stand in the shoes of scientists and witness the degree to which breakthroughs emerge from accidents, conflict and sheer mental stamina.
-<!--SR:!2026-12-27,9,250-->
+<!--SR:!2027-01-28,31,270-->
 
 ---
 
@@ -1004,21 +1004,21 @@ A return to that version of scientific literacy, which focused more on teaching 
 教育工作者提出了让高中学生完成详细的实验室练习的主张，他们认为这种练习之所以有益，主要是因为它能增强逻辑推理能力和观察能力。
 ?
 Educators advanced the idea of having students complete detailed laboratory exercises in high schools in the belief that such work was beneficial primarily as a way to enhance logical reasoning and observational skills.
-<!--SR:!2026-12-27,7,250-->
+<!--SR:!2027-01-20,24,270-->
 
 ---
 
 直到 20 世纪 40 年代“科学素养”这一说法出现，科学才拥有了它所需要的那个强有力的口号，足以引起公众关注，并使改善科学教育成为一项重要的国家目标。
 ?
 It wasn't until the phrase "scientific literacy" came along in the 1940s that science had the formidable slogan it needed to command public attention and make improving science education an important national goal.
-<!--SR:!2026-12-26,8,250-->
+<!--SR:!2027-01-22,27,270-->
 
 ---
 
 美国对科学素养的高度关注，最初源于科学技术在第二次世界大战中的关键作用，以及人们所认为的美国士兵素质上的欠缺。
 ?
 The intense focus on scientific literacy in the United States originally grew out of the critical role of science and technology during World War II, as well as the perceived deficiencies of American soldiers.
-<!--SR:!2026-12-28,10,270-->
+<!--SR:!2027-02-05,39,290-->
 
 ---
 
@@ -1171,6 +1171,115 @@ With the exception of a few celebrities like Oprah Winfrey — whose outsize pre
 <!--SR:!2027-01-01,8,250-->
 
 ---
+
+## 句子 162
+
+例如，如果网络中距离最初的影响者仅两度之遥的人**表现出抵制态度**，那么这一连锁式变革就不会传播很远，也不会影响到很多人。
+?
+If people in the network just **two degrees removed from** the initial influential **prove resistant**, for example, the cascade of change won’t propagate very far or affect many people.
+<!--SR:!2026-12-29,3,250-->
+
+---
+
+## 句子 163–171
+
+银行家们一直在公开场合为自己的困境自责。但在幕后，他们却把矛头指向了别人：会计准则制定者。
+?
+Bankers have been blaming themselves for their troubles in public. **Behind the scenes**, they have been taking aim at someone else: the accounting standard-setters.
+
+---
+
+银行抱怨说，这些规则迫使他们报告巨额亏损，这实在不公平。
+?
+Their rules, moan the banks, have forced them to report enormous losses, and it's just not fair.
+
+---
+
+这些规则修改给了银行更多自由，可以用模型为流动性不良的资产估值，并在利润表中确认长期资产损失时拥有更大灵活性。
+?
+These gave banks more freedom to use models to value illiquid assets and more flexibility in recognizing losses on long-term assets in their income statements.
+
+---
+
+然而银行股价上涨了，而且这些修改强化了某游说团体委婉地称为“管理层运用判断”的做法。
+?
+Yet bank shares rose and the changes enhance what one lobbying group politely calls "the use of judgment by management."
+
+---
+
+欧盟专员查理·麦克里维警告 IASB：它“并非生活在政治真空中”，而是“身处现实世界”；并且欧洲仍可能另行制定不同的规则。
+?
+Charlie McCreevy, a European commissioner, warned the IASB that it did "not live in a political vacuum" but "in the real world" and that Europe could yet develop different rules.
+
+---
+
+如今他们辩称，市场价格高估了损失，因为市场价格在很大程度上反映的是市场暂时的流动性不足，而不是坏账可能达到的规模。
+?
+Today they argue that market prices overstate losses, because they largely reflect the temporary illiquidity of markets, not the likely extent of bad debts.
+
+---
+
+但银行股票的交易价格低于其**账面价值**，这表明投资者持怀疑态度。
+?
+But banks' shares trade below their **book value**, suggesting that investors are skeptical.
+
+---
+
+而陷入停滞的市场，则在一定程度上反映了银行的瘫痪状态：银行因害怕在账面上确认亏损而不肯出售资产，却又不想买下那些所谓的便宜货。
+?
+And dead markets partly reflect the paralysis of banks which will not sell assets for fear of booking losses, yet are reluctant to buy all those supposed bargains.
+
+---
+
+FASB 和 IASB 过去一直就是这样做的——例如，它们顶着特殊利益集团的敌意，整顿了股票期权和养老金方面的规则。但如今，它们在向批评者**让步**，这只会让自己面临要求其作出更多让步的压力。
+?
+The FASB and IASB have been exactly that, cleaning up rules on stock options and pensions, for example, against hostility from special interests. But by **giving in to** critics now they are inviting pressure to make more concessions.
+
+---
+
+## 句子 172–178
+
+第一个（趋势）也更为重要的是，消费者越来越倾向于外出就餐。
+?
+The first and more important is the consumer's growing preference for eating out
+
+---
+
+这一发展正推动整个欧洲餐饮服务业的批发需求每年增长 4% 到 5%；相比之下，零售需求的增长率只有 1% 到 2%。
+?
+This development is boosting wholesale demand from the food service segment by 4 to 5 percent a year across Europe, compared with growth in retail demand of 1 to 2 percent.
+
+---
+
+无论如何，无论当前的消费模式会持续多久，这一变化最终都会受到越来越多国内外消费者的欢迎。
+?
+At any rate, this change will ultimately be acclaimed by **an ever-growing number of** both domestic and international consumers, regardless of how long the current consumer pattern will **take hold**.
+
+---
+
+总而言之，这显然是一个大型零售商可以有利可图地运用其庞大规模、现有基础设施，以及它们在管理**产品品类**、物流和**营销情报**方面久经考验的技能的市场。
+?
+All in all, this clearly seems to be a market in which big retailers could profitably apply their gigantic scale, existing infrastructure, and proven skills in the management of **product ranges**, logistics, and **marketing intelligence**.
+
+---
+
+掌握了欧洲批发业务种种复杂门道的零售商，完全有理由期望借此赚取丰厚的利润。至少，从整体上看是这样的。
+?
+Retailers that master the intricacies of wholesaling in Europe may well expect to rake in substantial profits thereby. At least, that is how it looks as a whole.
+
+---
+
+更仔细的考察会发现，各大国家市场之间存在重要差异，尤其是在客户群体和批发结构方面，以及各个食品饮料品类的**竞争态势**方面。
+?
+Closer inspection reveals important differences among the biggest national markets, especially in their customer segments and wholesale structures, as well as the **competitive dynamics** of individual food and drink categories.
+
+---
+
+大型零售商必须先理解这些差异，才能找出欧洲批发业中哪些细分领域可以让它们的独特能力击败规模较小但根深蒂固的竞争对手。
+?
+Big retailers must understand these differences before they can identify the segments of European wholesaling in which their particular abilities might unseat smaller but entrenched competitors.
+
+
 
 
 

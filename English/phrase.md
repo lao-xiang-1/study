@@ -23,7 +23,7 @@ fresh out of college::刚毕业；刚出校门
 <!--SR:!2027-01-13,57,310-->
 
 play out::发展；演变；（事情）如何发展
-<!--SR:!2026-12-28,44,290-->
+<!--SR:!2027-05-07,130,290-->
 
 put sb in charge of sth::让某人负责某事
 <!--SR:!2027-01-23,64,310-->
@@ -62,7 +62,7 @@ for its own sake::为其本身；为……而……（不因其他目的）
 <!--SR:!2027-01-21,58,310-->
 
 as a whole::作为一个整体；总体上
-<!--SR:!2026-12-27,37,290-->
+<!--SR:!2027-05-27,150,310-->
 
 be prone to::易于……；倾向于……
 <!--SR:!2027-01-17,54,310-->
@@ -337,7 +337,7 @@ a stretch::勉强的事；有点过分（magazines are a stretch 看杂志就有
 a foolproof recipe::万无一失的配方／办法
 <!--SR:!2026-12-29,11,270-->
 be drawn to sb/sth::被……吸引
-<!--SR:!2026-12-27,7,250-->
+<!--SR:!2027-01-14,18,250-->
 bountiful with::充满；富于
 <!--SR:!2027-01-03,15,290-->
 glimpsed alternative::瞥见的另一种可能（“瞥见的替代方案”）
@@ -429,4 +429,25 @@ looming threat::迫在眉睫的威胁
 ruling::裁决；裁定（法院的判决）
 <!--SR:!2027-01-09,16,290-->
 plausible-sounding::听起来有道理的；貌似合理的
-<!--SR:!2026-12-25,4,270-->
+<!--SR:!2027-01-04,7,270-->
+
+two degrees removed from::距……两度之遥（社交网络中隔着一个中间人，即二级关系）
+<!--SR:!2026-12-30,4,270-->
+prove resistant::表现出抵制态度；证明有抵抗力
+<!--SR:!2026-12-30,4,270-->
+behind the scenes::在幕后；暗中
+carry toxic assets at prices that attract buyers::以能吸引买家的价格持有有毒资产（carry 指在账面上持有、计列）
+a bruising encounter::一场激烈的交锋；令人受挫的遭遇
+rush through::匆匆通过；紧急推进
+cry out against::大声抗议；强烈反对；痛斥
+the pressure to fold::要求让步的压力（fold 指屈服、让步）
+book value::账面价值
+give in to::屈服于；向……让步
+object to::反对；不赞成
+loom large::（不祥之事）逼近；显得迫在眉睫；笼罩（心头）
+at a standstill::处于停滞状态；停顿
+an ever-growing number of::越来越多的
+take hold::固定下来；扎根；持续存在
+product ranges::产品系列；产品品类
+marketing intelligence::市场情报；营销情报
+competitive dynamics::竞争态势；竞争格局
