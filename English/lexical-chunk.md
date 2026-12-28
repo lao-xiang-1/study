@@ -590,7 +590,7 @@
 - **例句**：
   - The child fell asleep on her mother's **lap**.（孩子在母亲膝上睡着了。）
   - He ran the last **lap** in under a minute.（他最后一圈跑进了不到一分钟。）
-<!--SR:!2026-12-25,39,290-->
+<!--SR:!2027-05-31,157,310-->
 
 ---
 
