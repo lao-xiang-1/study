@@ -250,7 +250,7 @@ Instead of moving quickly to **assume useful roles** in the overall problem solu
 对于每一个新的隐层单元，我们尝试最大化该单元输出与待消除的残余误差信号（residual error signal）之间相关性的幅值。
 ?
 For each new hidden unit, we attempt to maximize the magnitude of the correlation between the new unit's output and the residual error signal we are trying to eliminate.
-<!--SR:!2026-12-29,27,210-->
+<!--SR:!2027-02-25,58,210-->
 
 ---
 
@@ -295,7 +295,7 @@ The anime Guilty Crown may have a 50/50 ratio of like and dislike in the fandom 
 本地 stdio 服务器是 Claude Code 在您的机器上作为子进程启动的程序，而非通过 URL 访问的服务。对于需要访问本地资源（如浏览器、文件系统或数据库套接字）的工具，应使用此类服务器。
 ?
 A local stdio server is a program Claude Code starts as a subprocess on your machine, rather than a service it reaches over a URL. Use one for tools that need access to local resources like a browser, your filesystem, or a database socket.
-<!--SR:!2026-12-29,71,290-->
+<!--SR:!2027-07-23,206,290-->
 
 ---
 
@@ -860,7 +860,7 @@ A woman says there have been fewer street fights since the arrival of the wirele
 确实，在数字化之前的八十多年里，线性的语音广播带来了“意外之喜”这份礼物，为一段驾车旅程或枯燥的体力活随机增添生趣。
 ?
 True: for more than 80 pre-digital years, linear speech broadcasting brought the gift of serendipity, random enlivening of a car journey or dull manual task.
-<!--SR:!2026-12-29,18,250-->
+<!--SR:!2027-02-15,47,250-->
 
 ---
 
@@ -946,7 +946,7 @@ At a pinch, they might pick up a business book before a long flight, in the hope
 但在这些狭窄的兴趣水池之外，还有一片广阔的海洋在等着你，那里满是蓄势待发的想法、精神的冒险和想象力的焕新。
 ?
 But outside those narrow pools of interest, a vast ocean awaits, bountiful with simmering ideas, mental adventure and imaginative refreshment.
-<!--SR:!2026-12-30,12,270-->
+<!--SR:!2027-01-31,32,270-->
 
 ---
 
@@ -960,7 +960,7 @@ A poem draws a picture of reality, a "glimpsed alternative" that sets up a contr
 我们正处在一个科普写作的黄金时代，这些作品如此清晰易懂，就连外行读者也能享受发现过程的那种不可预测性。
 ?
 We are living through a golden age of science writing, so lucid and accessible that even lay readers can relish the unpredictability of discovery.
-<!--SR:!2026-12-29,10,270-->
+<!--SR:!2027-01-24,26,270-->
 
 ---
 
@@ -981,7 +981,7 @@ Standing in the shoes of others fine tunes our social understanding
 研究还发现，阅读能让我们更乐于助人、减少偏见，甚至延年益寿——而如果手里有一本好书，这份长寿我们会享受得更加充分。
 ?
 Reading has also been found to make us more helpful, to reduce bias, and even to increase longevity — something we will enjoy **all the more** if we have a good book in our hands.
-<!--SR:!2026-12-30,12,270-->
+<!--SR:!2027-02-14,46,290-->
 
 ---
 
@@ -990,14 +990,14 @@ Reading has also been found to make us more helpful, to reduce bias, and even to
 追溯这一术语的历史，我们可以看到“科学素养”的定义如何随时间推移而不断变化，这使得在确定科学教育目标时更加众说纷纭、莫衷一是。
 ?
 Tracing the history of the term, we can see how the definition of scientific literacy has shifted over time, muddying the waters when it comes to determining the goals of science education.
-<!--SR:!2026-12-29,11,270-->
+<!--SR:!2027-01-30,31,270-->
 
 ---
 
 重回那一版本的科学素养——它更注重教授科学是什么、如何运作，而不那么注重记忆科学事实——似乎正是当今社会迫切需要的东西。
 ?
 A return to that version of scientific literacy, which focused more on teaching what science is and how it works and less on memorizing scientific facts, seems like something society today desperately needs.
-<!--SR:!2026-12-29,11,270-->
+<!--SR:!2027-01-28,29,270-->
 
 ---
 
@@ -1101,7 +1101,7 @@ In those far-off days, it **was taken for granted** that the critics of major pa
 纽曼写道：「有足够的头脑或文学天赋、能在新闻业中站得住脚的作家实在太少，以至于我忍不住想把『新闻业』定义为『那些没人读的作家用来称呼那些有人读的作家的一个贬义词』。」
 ?
 "So few authors have brains enough or literary gift enough to **keep their own end up** in journalism," Newman wrote, "that **I am tempted to define 'journalism' as 'a term of contempt applied by writers who are not read to writers who are'**."
-<!--SR:!2026-12-30,7,250-->
+<!--SR:!2027-01-18,19,250-->
 
 ---
 
@@ -1117,7 +1117,7 @@ Now the nation’s top patent court **appears** completely ready to **scale back
 在一项令知识产权律师议论纷纷的举措中，美国联邦巡回上诉法院表示，它将利用某一特定案件对商业方法专利进行广泛审查。
 ?
 In a move that has intellectual-property lawyers **abuzz**, the US Court of **Appeals** for the Federal Circuit said it would use a particular case to conduct a **broad** review of business-method patents.
-<!--SR:!2026-12-30,7,250-->
+<!--SR:!2027-01-17,18,250-->
 
 ---
 
@@ -1177,7 +1177,7 @@ With the exception of a few celebrities like Oprah Winfrey — whose outsize pre
 例如，如果网络中距离最初的影响者仅两度之遥的人**表现出抵制态度**，那么这一连锁式变革就不会传播很远，也不会影响到很多人。
 ?
 If people in the network just **two degrees removed from** the initial influential **prove resistant**, for example, the cascade of change won’t propagate very far or affect many people.
-<!--SR:!2026-12-29,3,250-->
+<!--SR:!2027-01-06,8,250-->
 
 ---
 
@@ -1186,54 +1186,63 @@ If people in the network just **two degrees removed from** the initial influenti
 银行家们一直在公开场合为自己的困境自责。但在幕后，他们却把矛头指向了别人：会计准则制定者。
 ?
 Bankers have been blaming themselves for their troubles in public. **Behind the scenes**, they have been taking aim at someone else: the accounting standard-setters.
+<!--SR:!2026-12-31,3,250-->
 
 ---
 
 银行抱怨说，这些规则迫使他们报告巨额亏损，这实在不公平。
 ?
 Their rules, moan the banks, have forced them to report enormous losses, and it's just not fair.
+<!--SR:!2027-01-01,4,270-->
 
 ---
 
 这些规则修改给了银行更多自由，可以用模型为流动性不良的资产估值，并在利润表中确认长期资产损失时拥有更大灵活性。
 ?
 These gave banks more freedom to use models to value illiquid assets and more flexibility in recognizing losses on long-term assets in their income statements.
+<!--SR:!2027-01-02,3,250-->
 
 ---
 
 然而银行股价上涨了，而且这些修改强化了某游说团体委婉地称为“管理层运用判断”的做法。
 ?
 Yet bank shares rose and the changes enhance what one lobbying group politely calls "the use of judgment by management."
+<!--SR:!2027-01-02,3,250-->
 
 ---
 
 欧盟专员查理·麦克里维警告 IASB：它“并非生活在政治真空中”，而是“身处现实世界”；并且欧洲仍可能另行制定不同的规则。
 ?
 Charlie McCreevy, a European commissioner, warned the IASB that it did "not live in a political vacuum" but "in the real world" and that Europe could yet develop different rules.
+<!--SR:!2027-01-02,3,250-->
 
 ---
 
 如今他们辩称，市场价格高估了损失，因为市场价格在很大程度上反映的是市场暂时的流动性不足，而不是坏账可能达到的规模。
 ?
 Today they argue that market prices overstate losses, because they largely reflect the temporary illiquidity of markets, not the likely extent of bad debts.
+<!--SR:!2027-01-01,3,250-->
 
 ---
 
 但银行股票的交易价格低于其**账面价值**，这表明投资者持怀疑态度。
 ?
 But banks' shares trade below their **book value**, suggesting that investors are skeptical.
+<!--SR:!2026-12-31,3,250-->
 
 ---
 
 而陷入停滞的市场，则在一定程度上反映了银行的瘫痪状态：银行因害怕在账面上确认亏损而不肯出售资产，却又不想买下那些所谓的便宜货。
 ?
 And dead markets partly reflect the paralysis of banks which will not sell assets for fear of booking losses, yet are reluctant to buy all those supposed bargains.
+<!--SR:!2027-01-01,3,250-->
 
 ---
 
 FASB 和 IASB 过去一直就是这样做的——例如，它们顶着特殊利益集团的敌意，整顿了股票期权和养老金方面的规则。但如今，它们在向批评者**让步**，这只会让自己面临要求其作出更多让步的压力。
 ?
 The FASB and IASB have been exactly that, cleaning up rules on stock options and pensions, for example, against hostility from special interests. But by **giving in to** critics now they are inviting pressure to make more concessions.
+<!--SR:!2027-01-01,3,250-->
 
 ---
 
@@ -1242,42 +1251,49 @@ The FASB and IASB have been exactly that, cleaning up rules on stock options and
 第一个（趋势）也更为重要的是，消费者越来越倾向于外出就餐。
 ?
 The first and more important is the consumer's growing preference for eating out
+<!--SR:!2027-01-03,4,270-->
 
 ---
 
 这一发展正推动整个欧洲餐饮服务业的批发需求每年增长 4% 到 5%；相比之下，零售需求的增长率只有 1% 到 2%。
 ?
 This development is boosting wholesale demand from the food service segment by 4 to 5 percent a year across Europe, compared with growth in retail demand of 1 to 2 percent.
+<!--SR:!2027-01-02,3,250-->
 
 ---
 
 无论如何，无论当前的消费模式会持续多久，这一变化最终都会受到越来越多国内外消费者的欢迎。
 ?
 At any rate, this change will ultimately be acclaimed by **an ever-growing number of** both domestic and international consumers, regardless of how long the current consumer pattern will **take hold**.
+<!--SR:!2026-12-31,3,250-->
 
 ---
 
 总而言之，这显然是一个大型零售商可以有利可图地运用其庞大规模、现有基础设施，以及它们在管理**产品品类**、物流和**营销情报**方面久经考验的技能的市场。
 ?
 All in all, this clearly seems to be a market in which big retailers could profitably apply their gigantic scale, existing infrastructure, and proven skills in the management of **product ranges**, logistics, and **marketing intelligence**.
+<!--SR:!2027-01-01,3,250-->
 
 ---
 
 掌握了欧洲批发业务种种复杂门道的零售商，完全有理由期望借此赚取丰厚的利润。至少，从整体上看是这样的。
 ?
 Retailers that master the intricacies of wholesaling in Europe may well expect to rake in substantial profits thereby. At least, that is how it looks as a whole.
+<!--SR:!2026-12-31,3,250-->
 
 ---
 
 更仔细的考察会发现，各大国家市场之间存在重要差异，尤其是在客户群体和批发结构方面，以及各个食品饮料品类的**竞争态势**方面。
 ?
 Closer inspection reveals important differences among the biggest national markets, especially in their customer segments and wholesale structures, as well as the **competitive dynamics** of individual food and drink categories.
+<!--SR:!2027-01-01,3,250-->
 
 ---
 
 大型零售商必须先理解这些差异，才能找出欧洲批发业中哪些细分领域可以让它们的独特能力击败规模较小但根深蒂固的竞争对手。
 ?
 Big retailers must understand these differences before they can identify the segments of European wholesaling in which their particular abilities might unseat smaller but entrenched competitors.
+<!--SR:!2027-01-02,3,250-->
 
 
 
