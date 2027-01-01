@@ -1,4 +1,4 @@
-#flashcards/马原
+#flashcards/马原/easy
 
 **单选 120、**（）是政治上层建筑的核心。
 A、 经济体制

@@ -56,7 +56,7 @@ asset bubble::资产泡沫
 <!--SR:!2027-01-30,65,310-->
 
 excessive borrowing::过度借贷
-<!--SR:!2026-12-31,41,290-->
+<!--SR:!2027-06-15,165,310-->
 
 for its own sake::为其本身；为……而……（不因其他目的）
 <!--SR:!2027-01-21,58,310-->
@@ -333,7 +333,7 @@ associate::同事；专员
 at a pinch::必要时；实在没办法时
 <!--SR:!2027-01-02,14,290-->
 a stretch::勉强的事；有点过分（magazines are a stretch 看杂志就有点勉强了）
-<!--SR:!2026-12-31,12,270-->
+<!--SR:!2027-02-13,43,290-->
 a foolproof recipe::万无一失的配方／办法
 <!--SR:!2027-02-10,42,290-->
 be drawn to sb/sth::被……吸引
@@ -349,7 +349,7 @@ stand in sb's shoes::站在某人的立场上（≈ put oneself in sb's shoes）
 fine-tune::精细调校；微调
 <!--SR:!2027-01-04,16,290-->
 relish sth::享受；品味
-<!--SR:!2026-12-31,12,270-->
+<!--SR:!2027-02-17,47,290-->
 all the more::更加；愈发
 <!--SR:!2027-01-03,15,290-->
 lay reader::非专业读者；外行读者
@@ -392,7 +392,7 @@ telephone-parts factory::电话零件厂
 Hawthorne Plant::霍桑工厂
 <!--SR:!2027-01-04,11,270-->
 shop-floor lighting::车间照明（生产现场照明）
-<!--SR:!2026-12-31,8,250-->
+<!--SR:!2027-01-29,29,270-->
 arise (arose)::产生；出现（常指想法、问题等）
 <!--SR:!2027-01-08,15,290-->
 rise (rose)::上升；增长
@@ -402,7 +402,7 @@ in store::即将发生；在等待着（have sth in store 有……在等待）
 hit a plateau::达到平台期；进入停滞期
 <!--SR:!2027-01-05,12,270-->
 pin down::确切查明；准确界定；确定下来
-<!--SR:!2027-01-01,8,250-->
+<!--SR:!2027-01-30,29,270-->
 
 wore their learning lightly::不炫耀学识；举重若轻地展现学问
 <!--SR:!2027-01-23,24,270-->
@@ -423,7 +423,7 @@ in detail and at length::详细而充分地；详尽长篇地
 a dramatic about-face::戏剧性的 180 度大转弯；态度的彻底转变
 <!--SR:!2027-01-05,12,270-->
 a patent on a way of pooling mutual-fund assets::一项关于共同基金资产汇集方式的专利
-<!--SR:!2027-01-01,9,250-->
+<!--SR:!2027-02-02,32,270-->
 looming threat::迫在眉睫的威胁
 <!--SR:!2027-01-05,12,270-->
 ruling::裁决；裁定（法院的判决）
@@ -440,11 +440,11 @@ behind the scenes::在幕后；暗中
 carry toxic assets at prices that attract buyers::以能吸引买家的价格持有有毒资产（carry 指在账面上持有、计列）
 <!--SR:!2027-01-03,4,270-->
 a bruising encounter::一场激烈的交锋；令人受挫的遭遇
-<!--SR:!2026-12-31,3,250-->
+<!--SR:!2027-01-11,11,270-->
 rush through::匆匆通过；紧急推进
 <!--SR:!2027-01-03,4,270-->
 cry out against::大声抗议；强烈反对；痛斥
-<!--SR:!2026-12-31,3,250-->
+<!--SR:!2027-01-11,11,270-->
 the pressure to fold::要求让步的压力（fold 指屈服、让步）
 <!--SR:!2027-01-03,4,270-->
 book value::账面价值
@@ -456,14 +456,23 @@ object to::反对；不赞成
 loom large::（不祥之事）逼近；显得迫在眉睫；笼罩（心头）
 <!--SR:!2027-01-03,4,270-->
 at a standstill::处于停滞状态；停顿
-<!--SR:!2027-01-01,4,270-->
+<!--SR:!2027-01-17,16,290-->
 an ever-growing number of::越来越多的
 <!--SR:!2027-01-03,4,270-->
-take hold::固定下来；扎根；持续存在
-<!--SR:!2026-12-31,3,250-->
+take hold
+?
+固定下来；扎根；持续存在
+
+**例句**：
+- The idea quickly took hold among young people.（这个想法很快在年轻人中扎了根。）
+- It is unclear how long the current calm will take hold.（当前的平静能持续多久尚不清楚）
+<!--SR:!2027-01-10,9,250-->
+---
 product ranges::产品系列；产品品类
-<!--SR:!2027-01-01,4,270-->
+<!--SR:!2027-01-12,11,270-->
 marketing intelligence::市场情报；营销情报
-<!--SR:!2027-01-01,4,270-->
+<!--SR:!2027-01-16,15,290-->
 competitive dynamics::竞争态势；竞争格局
 <!--SR:!2027-01-02,3,250-->
+raise sth to the third power::把某数字取三次方
+<!--SR:!2027-01-05,4,270-->

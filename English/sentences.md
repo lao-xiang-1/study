@@ -141,7 +141,7 @@ This information is typically reportable, **in the sense that** it can be put in
 通常认为，有若干功能特性可将意识上可通达的信息与无意识加工区分开来
 ?
 Several functional properties are commonly held to distinguish consciously accessible information from unconscious processing.
-<!--SR:!2026-12-31,25,210-->
+<!--SR:!2027-01-14,13,190-->
 
 ---
 
@@ -384,7 +384,7 @@ You can perform standard matrix multiplication, which computes the inner product
 乘法、除法和幂的矩阵运算符各自都有一个对应的、逐元素（element-wise）运算的数组运算符。例如，把 a 的每个元素都取三次方：
 ?
 The matrix operators for multiplication, division, and power each have a corresponding array operator that operates element-wise. For example, raise each element of a to the third power:
-<!--SR:!2026-12-31,61,310-->
+<!--SR:!2027-07-09,189,310-->
 
 ---
 
@@ -514,7 +514,7 @@ Such people tend to like complexity **for its own sake**, but they often do not 
 银行业中有些部分永远都易于遭遇风险，但许多银行家已经变得对风险的潜在冲击无动于衷，因为他们想当然地认为：无论银行行为多么鲁莽，政府总会在那里出手相救。
 ?
 There are parts of the **banking sector** that will always be prone to risk, but many bankers have come to feel immune to its potential impact, because they presume that, however recklessly banks behave, governments will always be there to bail them out.
-<!--SR:!2026-12-31,41,290-->
+<!--SR:!2027-04-28,118,290-->
 
 ---
 
@@ -630,14 +630,14 @@ I should have gone to university.
 这个数值越大，连接权重与神经元成对状态之间的整体一致性就越高。
 ?
 The larger that number is, the more overall **agreement** there is between connection weights and **pairwise states** of neurons.
-<!--SR:!2026-12-31,29,270-->
+<!--SR:!2027-03-22,81,270-->
 
 ---
 
 虽然我们可以对 Hopfield 网络加以推广、以容纳非对称的连接，但这样做会引入复杂性，并可能导致不稳定的行为。
 ?
-While we could generalize a Hopfield network to account for **asymmetric** connections, it would introduce complications and potentially unstable behavior.
-<!--SR:!2027-01-01,20,270-->
+While we could generalize a Hopfield network to **account for** asymmetric connections, it would introduce complications and potentially unstable behavior.
+<!--SR:!2027-03-18,76,290-->
 
 ---
 
@@ -1048,7 +1048,7 @@ Admission is free.
 这两张图表展示了一项关于消费者对养老机器人的接受度及首要关注点的调查。
 ?
 The two charts **present a survey** on consumers' acceptance of eldercare robots and their primary concerns.
-<!--SR:!2026-12-31,8,250-->
+<!--SR:!2027-01-30,29,270-->
 
 ---
 
@@ -1079,15 +1079,15 @@ the extremely influential idea that the very act of **being experimented upon** 
 
 然而，20 世纪出版的许多最重要的评论文集，很大一部分内容其实都来自报纸评论。
 ?
-Yet a considerable number of the most significant collections of criticism published in the 20th century consisted in large part of newspaper reviews.
-<!--SR:!2026-12-31,8,250-->
+Yet a considerable number of the most significant collections of criticism published in the 20th century **consisted** in large part **of** newspaper reviews.
+<!--SR:!2027-01-29,28,270-->
 
 ---
 
 我们离 20 世纪初至二战前夕在英国发表的、不拘一格的报纸评论就更远了：那个年代新闻纸极其便宜，而文采斐然的文艺评论被视为其所刊载刊物的一种装饰。
 ?
 We are even farther **removed** from the **unfocused** newspaper reviews published in England between **the turn of** the 20th century and **the eve of** World War II, at a time when newsprint was dirt-cheap and stylish arts criticism was considered an **ornament** to the publications in which it appeared.
-<!--SR:!2027-01-01,9,250-->
+<!--SR:!2027-01-23,22,250-->
 
 ---
 
@@ -1145,7 +1145,7 @@ Later, more established companies raced to add such patents to their files, if o
 2005 年，IBM 在一份法庭文件中指出，它已被授予 300 多项商业方法专利，尽管它对授予这些专利的法律依据存有质疑。
 ?
 In 2005, IBM noted in a court **filing**（file ‘提交’ 的名词形式）that it had been issued more than 300 business-method patents, despite the fact that it questioned the legal basis for granting them.
-<!--SR:!2026-12-31,8,250-->
+<!--SR:!2027-01-21,20,250-->
 
 ---
 
@@ -1159,7 +1159,7 @@ They took positions in court cases opposing the practice.
 大法官们表示，太多专利因“发明”显而易见而被维持有效。
 ?
 The justices **signaled** that too many patents were being **upheld** for "inventions" that are obvious.
-<!--SR:!2027-01-01,9,250-->
+<!--SR:!2027-01-24,23,250-->
 
 ---
 
@@ -1168,7 +1168,7 @@ The justices **signaled** that too many patents were being **upheld** for "inven
 除了像奥普拉·温弗瑞这样的少数名人——她的巨大影响力主要来自媒体，而非人际影响——之外，即便是人群中最有影响力的人，也并不会与那么多的人交往。
 ?
 With the exception of a few celebrities like Oprah Winfrey — whose outsize presence is primarily a function of media, not interpersonal influence — even the most influential members of a population simply don’t interact with that many others.
-<!--SR:!2027-01-01,8,250-->
+<!--SR:!2027-01-28,27,270-->
 
 ---
 
@@ -1186,14 +1186,14 @@ If people in the network just **two degrees removed from** the initial influenti
 银行家们一直在公开场合为自己的困境自责。但在幕后，他们却把矛头指向了别人：会计准则制定者。
 ?
 Bankers have been blaming themselves for their troubles in public. **Behind the scenes**, they have been taking aim at someone else: the accounting standard-setters.
-<!--SR:!2026-12-31,3,250-->
+<!--SR:!2027-01-11,11,270-->
 
 ---
 
 银行抱怨说，这些规则迫使他们报告巨额亏损，这实在不公平。
 ?
 Their rules, moan the banks, have forced them to report enormous losses, and it's just not fair.
-<!--SR:!2027-01-01,4,270-->
+<!--SR:!2027-01-15,14,290-->
 
 ---
 
@@ -1221,28 +1221,28 @@ Charlie McCreevy, a European commissioner, warned the IASB that it did "not live
 如今他们辩称，市场价格高估了损失，因为市场价格在很大程度上反映的是市场暂时的流动性不足，而不是坏账可能达到的规模。
 ?
 Today they argue that market prices overstate losses, because they largely reflect the temporary illiquidity of markets, not the likely extent of bad debts.
-<!--SR:!2027-01-01,3,250-->
+<!--SR:!2027-01-13,12,270-->
 
 ---
 
 但银行股票的交易价格低于其**账面价值**，这表明投资者持怀疑态度。
 ?
 But banks' shares trade below their **book value**, suggesting that investors are skeptical.
-<!--SR:!2026-12-31,3,250-->
+<!--SR:!2027-01-10,9,250-->
 
 ---
 
 而陷入停滞的市场，则在一定程度上反映了银行的瘫痪状态：银行因害怕在账面上确认亏损而不肯出售资产，却又不想买下那些所谓的便宜货。
 ?
 And dead markets partly reflect the paralysis of banks which will not sell assets for fear of booking losses, yet are reluctant to buy all those supposed bargains.
-<!--SR:!2027-01-01,3,250-->
+<!--SR:!2027-01-10,9,250-->
 
 ---
 
 FASB 和 IASB 过去一直就是这样做的——例如，它们顶着特殊利益集团的敌意，整顿了股票期权和养老金方面的规则。但如今，它们在向批评者**让步**，这只会让自己面临要求其作出更多让步的压力。
 ?
 The FASB and IASB have been exactly that, cleaning up rules on stock options and pensions, for example, against hostility from special interests. But by **giving in to** critics now they are inviting pressure to make more concessions.
-<!--SR:!2027-01-01,3,250-->
+<!--SR:!2027-01-10,9,250-->
 
 ---
 
@@ -1265,28 +1265,28 @@ This development is boosting wholesale demand from the food service segment by 4
 无论如何，无论当前的消费模式会持续多久，这一变化最终都会受到越来越多国内外消费者的欢迎。
 ?
 At any rate, this change will ultimately be acclaimed by **an ever-growing number of** both domestic and international consumers, regardless of how long the current consumer pattern will **take hold**.
-<!--SR:!2026-12-31,3,250-->
+<!--SR:!2027-01-13,12,270-->
 
 ---
 
 总而言之，这显然是一个大型零售商可以有利可图地运用其庞大规模、现有基础设施，以及它们在管理**产品品类**、物流和**营销情报**方面久经考验的技能的市场。
 ?
 All in all, this clearly seems to be a market in which big retailers could profitably apply their gigantic scale, existing infrastructure, and proven skills in the management of **product ranges**, logistics, and **marketing intelligence**.
-<!--SR:!2027-01-01,3,250-->
+<!--SR:!2027-01-10,9,250-->
 
 ---
 
 掌握了欧洲批发业务种种复杂门道的零售商，完全有理由期望借此赚取丰厚的利润。至少，从整体上看是这样的。
 ?
 Retailers that master the intricacies of wholesaling in Europe may well expect to rake in substantial profits thereby. At least, that is how it looks as a whole.
-<!--SR:!2026-12-31,3,250-->
+<!--SR:!2027-01-09,9,250-->
 
 ---
 
 更仔细的考察会发现，各大国家市场之间存在重要差异，尤其是在客户群体和批发结构方面，以及各个食品饮料品类的**竞争态势**方面。
 ?
 Closer inspection reveals important differences among the biggest national markets, especially in their customer segments and wholesale structures, as well as the **competitive dynamics** of individual food and drink categories.
-<!--SR:!2027-01-01,3,250-->
+<!--SR:!2027-01-08,7,250-->
 
 ---
 
